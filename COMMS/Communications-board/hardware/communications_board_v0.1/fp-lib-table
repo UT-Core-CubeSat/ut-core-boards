@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CubeSat_Footprints") (type "KiCad") (uri "${KIPRJMOD}/CubeSat_Footprints.pretty") (options "") (descr ""))
+)

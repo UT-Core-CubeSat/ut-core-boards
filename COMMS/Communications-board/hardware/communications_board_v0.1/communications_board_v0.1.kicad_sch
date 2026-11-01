@@ -21,7 +21,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "080750b4-48b1-4bfe-883f-72f31f661521")
-		(property "Sheetname" "S-Band_Frontend"
+		(property "Sheetname" "S-Band_TX_Frontend (page 5)"
 			(at 4.826 1084.1224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -251,7 +251,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "cfa7d154-d8b4-4bde-9340-873084b31295")
-		(property "Sheetname" "Transceiver"
+		(property "Sheetname" "S-Band_Transceiver"
 			(at 19.304 533.4504 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -297,7 +297,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "fa4e8e2f-8125-4d37-9663-35899f62c848")
-		(property "Sheetname" "UHF_Frontend"
+		(property "Sheetname" "UHF_Module"
 			(at 4.826 793.8004 0)
 			(show_name no)
 			(do_not_autoplace no)
