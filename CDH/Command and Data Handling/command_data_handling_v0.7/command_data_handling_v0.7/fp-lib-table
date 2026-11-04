@@ -23,4 +23,5 @@
   (lib (name "KMR221GLFS")(type "KiCad")(uri "${KIPRJMOD}/Libraries/KMR221GLFS.pretty")(options "")(descr ""))
   (lib (name "ATXK-H14-E-32.768KHZ-E50-T3")(type "KiCad")(uri "${KIPRJMOD}/Libraries/ATXK-H14-E-32.768KHZ-E50-T3.pretty")(options "")(descr ""))
   (lib (name "ABS07AIG-32.768KHZ-9-1-T")(type "KiCad")(uri "${KIPRJMOD}/Libraries/ABS07AIG-32.768KHZ-9-1-T.pretty")(options "")(descr ""))
+  (lib (name "TPS2553DRVT")(type "KiCad")(uri "${KIPRJMOD}/Libraries/TPS2553DRVT.pretty")(options "")(descr ""))
 )

@@ -24,4 +24,5 @@
   (lib (name "ATXK-H14-E-32.768KHZ-E50-T3")(type "KiCad")(uri "${KIPRJMOD}/Libraries/ATXK-H14-E-32.768KHZ-E50-T3.kicad_sym")(options "")(descr ""))
   (lib (name "ABS07AIG-32.768KHZ-9-1-T")(type "KiCad")(uri "${KIPRJMOD}/Libraries/ABS07AIG-32.768KHZ-9-1-T.kicad_sym")(options "")(descr ""))
   (lib (name "TPS2553DRVT")(type "KiCad")(uri "${KIPRJMOD}/Libraries/TPS2553DRVT.kicad_sym")(options "")(descr ""))
+  (lib (name "TCAN3403")(type "KiCad")(uri "${KIPRJMOD}/TCAN3403.kicad_sym")(options "")(descr ""))
 )
