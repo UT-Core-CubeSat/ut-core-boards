@@ -673,17 +673,13 @@
         "uuid": "77b22a10-fded-410d-8be1-41dec397f473"
       }
     ],
-    "used_designators": "U1-4,Y1,J1,IC1",
+    "used_designators": "U1-20,C5_RETRY1,Y1-3,R6_ILIM1,C6_RETRY1,R1,R3-24,J1-6,IC1-12,L1-3,#PWR1-14,R5_ILIM1,C1-55,C1_RETRY1-2,FB1-2,C2_RETRY1-2,S1-2,C7_RETRY1,D1-7,JP1-2,Q1-2,R1_FAULT1-2,R6_FAULT1,R1_ILIM1-2,R2_FAULT1-2,R2_ILIM1-2,R5_FAULT1,R7_FAULT1,R7_ILIM1",
     "variants": []
   },
   "sheets": [
     [
       "77b22a10-fded-410d-8be1-41dec397f473",
       "Root"
-    ],
-    [
-      "9b19688d-e692-4ed3-a358-23a53044468f",
-      "MCU_block"
     ],
     [
       "cfa7d154-d8b4-4bde-9340-873084b31295",
@@ -708,6 +704,18 @@
     [
       "400211c7-0970-4015-a6a2-f3624b5ffe8e",
       "Sensors_Monitoring"
+    ],
+    [
+      "28b35f1d-75bb-4797-b03b-c3d86d512505",
+      "MCU_block"
+    ],
+    [
+      "505d5c9f-e9e9-4d2e-bb42-4608d70678c1",
+      "AND_Lock"
+    ],
+    [
+      "49ad29e8-bcc7-40c3-a151-3f39be0947f4",
+      "AND_Lock1"
     ]
   ],
   "text_variables": {},

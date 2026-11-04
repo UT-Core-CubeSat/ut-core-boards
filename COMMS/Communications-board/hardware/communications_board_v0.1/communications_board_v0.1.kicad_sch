@@ -1120,6 +1120,52 @@
 		)
 	)
 	(sheet
+		(at 418.465 102.235)
+		(size 132.715 144.145)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "28b35f1d-75bb-4797-b03b-c3d86d512505")
+		(property "Sheetname" "MCU_block"
+			(at 418.465 101.5234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 418.465 246.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 20.574 2105.914)
 		(size 330.454 268.732)
 		(exclude_from_sim no)
@@ -1207,52 +1253,6 @@
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473"
 					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 16.256 268.224)
-		(size 281.94 223.012)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "9b19688d-e692-4ed3-a358-23a53044468f")
-		(property "Sheetname" "MCU_block"
-			(at 16.256 267.5124 0)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "MCU_block.kicad_sch"
-			(at 16.256 491.8206 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473"
-					(page "2")
 				)
 			)
 		)
