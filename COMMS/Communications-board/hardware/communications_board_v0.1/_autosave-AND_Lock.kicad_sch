@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "2c9c4a20-6937-43d7-92e1-49f0d92b165e")
+	(uuid "d5f69b0a-3c07-4f4c-a1cb-f63ed5b4c6d5")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:C_Small"
@@ -861,200 +861,200 @@
 		)
 	)
 	(junction
-		(at 148.59 60.96)
+		(at 121.92 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1dc71e39-ff11-4c1f-9673-eff6c9daa0fc")
+		(uuid "1c3b1131-1d52-4e8c-8a0c-2a565681211b")
 	)
 	(junction
-		(at 139.7 105.41)
+		(at 130.81 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "26c22009-2dbe-418b-9e94-4c69b9d56687")
+		(uuid "822e1271-ba28-4dbd-8b57-b402c6d42487")
 	)
 	(junction
-		(at 139.7 60.96)
+		(at 130.81 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d3e4ec4d-7e62-4415-b374-d86258bc03e4")
+		(uuid "8b32951b-2c52-4607-b4d4-3efabb685160")
 	)
 	(junction
-		(at 148.59 105.41)
+		(at 121.92 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f855b95d-7f5e-4e34-84fb-9582ef0e7d77")
+		(uuid "8f59407b-e186-458a-aa8d-3120628bf22e")
 	)
 	(wire
 		(pts
-			(xy 138.43 60.96) (xy 139.7 60.96)
+			(xy 121.92 116.84) (xy 130.81 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4e0ae276-9e63-40d1-b520-23b6342e9d1e")
+		(uuid "11483f81-73c7-416a-af9f-84b11c079001")
 	)
 	(wire
 		(pts
-			(xy 139.7 105.41) (xy 138.43 105.41)
+			(xy 130.81 69.85) (xy 130.81 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6a56f034-fbe6-4a37-b212-c84899e227b3")
+		(uuid "21e67c6c-3c32-4923-8d8a-2c16101a0467")
 	)
 	(wire
 		(pts
-			(xy 148.59 105.41) (xy 165.1 105.41)
+			(xy 120.65 72.39) (xy 121.92 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7258dddc-d073-4b49-a898-9fd00e3d8db3")
+		(uuid "d04f8f66-be9c-4bd7-a77b-a8f3ea4796b1")
 	)
 	(wire
 		(pts
-			(xy 133.35 68.58) (xy 133.35 72.39)
+			(xy 115.57 80.01) (xy 115.57 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7e10aa67-145b-49e3-a040-14d5661a1ad9")
+		(uuid "d7f7fcb2-0a37-467c-a8dd-c285881fc37e")
 	)
 	(wire
 		(pts
-			(xy 139.7 60.96) (xy 148.59 60.96)
+			(xy 115.57 124.46) (xy 115.57 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7f417493-c77b-488d-bb06-3b765340f1d5")
+		(uuid "df30500f-da93-4372-b18d-673fa6ce7940")
 	)
 	(wire
 		(pts
-			(xy 148.59 58.42) (xy 148.59 60.96)
+			(xy 121.92 116.84) (xy 120.65 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ae25ef6b-c136-4ff0-a02a-ec8ca6f6c146")
+		(uuid "e5e33554-bdbe-412a-ab5b-66e1a8ff583b")
 	)
 	(wire
 		(pts
-			(xy 139.7 105.41) (xy 148.59 105.41)
+			(xy 130.81 116.84) (xy 147.32 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d9b7a980-021a-456f-9019-5781e4314085")
+		(uuid "fafa1367-ca96-48a6-9c03-883cff705d66")
 	)
 	(wire
 		(pts
-			(xy 133.35 113.03) (xy 133.35 116.84)
+			(xy 121.92 72.39) (xy 130.81 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f4ccbc00-bd07-4a7e-8a6b-ef2c07af9c80")
-	)
-	(hierarchical_label "LCK1_1"
-		(shape input)
-		(at 123.19 92.71 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0fb65452-9fcd-4453-9f10-32e8c2d484f2")
-	)
-	(hierarchical_label "LCK2_IN"
-		(shape input)
-		(at 118.11 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5d06c282-c308-492b-8c91-8841e16d6803")
-	)
-	(hierarchical_label "LCK1_1"
-		(shape input)
-		(at 123.19 48.26 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "64e4634c-aae5-4c74-a2a3-3158bdc0532c")
-	)
-	(hierarchical_label "LCK1_2"
-		(shape input)
-		(at 133.35 77.47 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "65d522df-5342-405d-a5dd-a3e0aa755f35")
-	)
-	(hierarchical_label "RST"
-		(shape input)
-		(at 177.8 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7640ad88-6ce2-44a7-a4ea-c95403fa54f5")
-	)
-	(hierarchical_label "LCK1_2"
-		(shape input)
-		(at 133.35 121.92 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7d8f3920-5162-4527-a338-6234f524ed42")
+		(uuid "ff03578e-5dca-40a7-8f58-de57fca25ea3")
 	)
 	(hierarchical_label "LCK1_OUT"
 		(shape input)
-		(at 148.59 58.42 90)
+		(at 130.81 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f90fb576-c617-4bf2-a377-2c6fdf764e0f")
+		(uuid "2eb04226-2bbc-4ee5-b00e-5cd1bd7e65f8")
 	)
-	(hierarchical_label "LCK1_IN"
+	(hierarchical_label "LCK1_2"
 		(shape input)
-		(at 118.11 60.96 180)
+		(at 115.57 133.35 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f976ab8b-11f0-418f-b8da-d023462303a2")
+		(uuid "7a0ad886-773b-4d1f-9f52-6f1c76351d58")
+	)
+	(hierarchical_label "LCK2_IN"
+		(shape input)
+		(at 100.33 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8cf9fb3f-9d85-48a3-abaa-861cdd6933cf")
+	)
+	(hierarchical_label "LCK1_1"
+		(shape input)
+		(at 105.41 104.14 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "982aa8b7-022b-45eb-8057-822e4293b464")
+	)
+	(hierarchical_label "LCK1_1"
+		(shape input)
+		(at 105.41 59.69 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad8954cf-5ab4-4094-8d35-6d1ba15ea683")
+	)
+	(hierarchical_label "RST"
+		(shape input)
+		(at 160.02 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8f57067-cd30-4c8f-b7d6-e6ccb717b3a2")
+	)
+	(hierarchical_label "LCK1_2"
+		(shape input)
+		(at 115.57 88.9 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d06e7f0e-7bb2-4b3a-b34e-35732b09b848")
+	)
+	(hierarchical_label "LCK1_IN"
+		(shape input)
+		(at 100.33 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e6d85e8e-e24d-4564-a119-6f6a2ed51966")
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBTA94")
-		(at 123.19 58.42 270)
+		(at 105.41 114.3 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1063,9 +1063,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0bb8cb6f-900e-4aab-800b-217ea0e30a1a")
-		(property "Reference" "Q1"
-			(at 123.19 64.77 90)
+		(uuid "03456773-c383-46f1-9c14-af63cd02108e")
+		(property "Reference" "Q12"
+			(at 105.41 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1075,7 +1075,7 @@
 			)
 		)
 		(property "Value" "MMBTA94"
-			(at 123.19 67.31 90)
+			(at 105.41 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1085,7 +1085,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 121.285 63.5 0)
+			(at 103.505 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1098,7 +1098,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/mmbta92.pdf"
-			(at 123.19 58.42 0)
+			(at 105.41 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1110,7 +1110,29 @@
 			)
 		)
 		(property "Description" "0.3A Ic, 400V Vce, PNP High Voltage Transistor, SOT-23"
-			(at 123.19 58.42 0)
+			(at 105.41 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 105.41 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 105.41 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1121,40 +1143,30 @@
 			)
 		)
 		(pin "2"
-			(uuid "d19f66a0-22d6-4570-aa14-f972aa2f0207")
+			(uuid "e486caa7-d14c-4220-84b4-a7c40f52662b")
 		)
 		(pin "3"
-			(uuid "350c8ed5-28f3-4d50-833c-2461a8c59a95")
+			(uuid "4de40049-8aee-44d7-a0e3-a95ab51dd6af")
 		)
 		(pin "1"
-			(uuid "7190ef8a-58c1-46da-ba19-7a9f8bd1dab1")
+			(uuid "f8712e70-d714-4761-b194-ec61864891ec")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q11")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "Q17")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q1")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q11")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q1")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "Q12")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT2222A")
-		(at 133.35 63.5 90)
+		(lib_id "Device:R_Small")
+		(at 121.92 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1163,29 +1175,247 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "174d1f5c-0bed-449d-815f-99586872bbbe")
-		(property "Reference" "Q3"
-			(at 133.35 54.61 90)
+		(uuid "21b446de-bda1-4658-a2fd-9c2145ca124d")
+		(property "Reference" "R55"
+			(at 124.46 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5kR"
+			(at 124.46 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 121.92 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 121.92 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 121.92 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 121.92 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b588f83-6319-49b1-b4a3-a2bcaa1c3d74")
+		)
+		(pin "2"
+			(uuid "e4c197e0-d2ed-4ce1-aa69-8d62116283e9")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "R62")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 115.57 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2ec2a3f7-4be1-4cf9-9fb0-770d3f354562")
+		(property "Reference" "R53"
+			(at 118.11 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kR"
+			(at 118.11 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 115.57 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 115.57 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 115.57 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 115.57 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "330a9477-69df-4dc2-b937-cb8fb0410817")
+		)
+		(pin "2"
+			(uuid "219bba50-ab53-40fc-9463-6c2c744e67b8")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "R60")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:MMBT2222A")
+		(at 157.48 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3854448e-83c8-43d4-86cd-3a0ce52f6154")
+		(property "Reference" "Q15"
+			(at 162.56 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(property "Value" "MMBT2222A"
-			(at 133.35 57.15 90)
+			(at 162.56 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 135.255 58.42 0)
+			(at 162.56 118.745 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1198,7 +1428,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf"
-			(at 133.35 63.5 0)
+			(at 157.48 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1210,7 +1440,29 @@
 			)
 		)
 		(property "Description" "600mA Ic, 40V Vce, NPN Transistor, SOT-23"
-			(at 133.35 63.5 0)
+			(at 157.48 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 157.48 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 157.48 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1221,32 +1473,22 @@
 			)
 		)
 		(pin "3"
-			(uuid "13181f1e-f49f-498e-9abb-4167dd0a1cd2")
+			(uuid "31e7637a-54d6-4cb3-aa71-818cf5eb523c")
 		)
 		(pin "1"
-			(uuid "1fa619ad-3487-42cc-ac81-5c2e6e386985")
+			(uuid "026d1f79-2e94-4e1f-a66a-af5ce22db9f7")
 		)
 		(pin "2"
-			(uuid "0c4d7667-8859-4cdb-a433-9cb3a795193b")
+			(uuid "26260225-66b2-454b-8c91-f41df22f3e55")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q13")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "Q20")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q3")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q13")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q3")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "Q15")
 					(unit 1)
 				)
 			)
@@ -1254,7 +1496,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 139.7 63.5 0)
+		(at 105.41 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1263,201 +1505,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1b85c544-f545-4ef9-b7ef-31c419896508")
-		(property "Reference" "R80"
-			(at 142.24 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5kR"
-			(at 142.24 64.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 139.7 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 139.7 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "692d743b-6456-4887-af49-f325f51458a7")
-		)
-		(pin "2"
-			(uuid "96509ffd-b3c6-4f06-b09e-7dc11b0af010")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R98")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R80")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R98")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R80")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 148.59 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2d41f40b-95d1-4237-b478-409ffb78bd86")
-		(property "Reference" "C84"
-			(at 151.13 106.6862 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 151.13 109.2262 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 148.59 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 148.59 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ceeccf69-d2a3-45a2-89d7-e35d802fa098")
-		)
-		(pin "1"
-			(uuid "abb3a34b-e9d5-4cbc-b7d1-d88e6fc629d6")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "C92")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "C84")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "C92")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "C84")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 133.35 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "43343938-acf4-4300-8b09-d9a08010204e")
-		(property "Reference" "R79"
-			(at 135.89 118.1099 0)
+		(uuid "41f1f1ad-8eab-4c8a-b9a2-527cc9091a79")
+		(property "Reference" "R50"
+			(at 107.95 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1468,7 +1518,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 135.89 120.6499 0)
+			(at 107.95 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1479,7 +1529,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 133.35 119.38 0)
+			(at 105.41 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1490,7 +1540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 119.38 0)
+			(at 105.41 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1501,7 +1551,29 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 133.35 119.38 0)
+			(at 105.41 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 105.41 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 105.41 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1512,37 +1584,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "c131b35f-d7c3-4914-9178-d4ce1d370dde")
+			(uuid "be44e392-a4c8-480c-a87d-58deeec5d345")
 		)
 		(pin "2"
-			(uuid "45bcf3d5-a3b7-47f5-a6dc-520033d8f64b")
+			(uuid "26f9105a-7faa-430c-ad30-fae22dd5e473")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R97")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "R57")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R79")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R97")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R79")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "R50")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 148.59 110.49 0)
+		(lib_id "Transistor_BJT:MMBT2222A")
+		(at 115.57 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1551,10 +1613,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4f95301a-3bf4-4c63-b73d-1c389df7471c")
-		(property "Reference" "#PWR0762"
-			(at 148.59 116.84 0)
-			(hide yes)
+		(uuid "468f70b6-f51f-47d7-92ec-f4f24b92fb64")
+		(property "Reference" "Q13"
+			(at 115.57 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1563,667 +1624,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 148.59 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed7f709a-b9cd-400e-a2af-4f966fd25cad")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR076")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR0762")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR076")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR061")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 139.7 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f45d01a-18a1-4a71-bd35-cdb991be5f54")
-		(property "Reference" "R81"
-			(at 142.24 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5kR"
-			(at 142.24 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 139.7 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 139.7 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c32b384-2fbd-428f-9527-78a33ff6314d")
-		)
-		(pin "2"
-			(uuid "bd22c1ac-9d4f-4791-a2df-24d3c937cf74")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R99")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R81")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R99")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R81")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 133.35 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "69572030-8f54-4cdd-a96b-ea764262144d")
-		(property "Reference" "R78"
-			(at 135.89 73.6599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kR"
-			(at 135.89 76.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 133.35 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 133.35 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "909efc72-edf9-48a1-977e-2f2f84fb3519")
-		)
-		(pin "2"
-			(uuid "1ca68156-8b0d-481a-ba33-22abf3994dae")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R96")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R78")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R96")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R78")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 123.19 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "712c3deb-8cd1-4e90-baa0-91feef891904")
-		(property "Reference" "R76"
-			(at 125.73 49.5299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kR"
-			(at 125.73 52.0699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 123.19 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 123.19 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a8f1dd6-a2f0-4b8d-89e9-679808c7be4f")
-		)
-		(pin "2"
-			(uuid "785bedf3-df13-460b-9c27-0a9fc9739ddc")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R94")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R76")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R94")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R76")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 148.59 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7236170c-e6e2-4f82-9b97-650b031ab40a")
-		(property "Reference" "#PWR075"
-			(at 148.59 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 148.59 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 148.59 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "01155329-d51b-4e5c-9e87-40afa9f175dc")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR0752")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR075")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 139.7 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7dfef261-d60d-45f9-b656-9831b145f69c")
-		(property "Reference" "#PWR073"
-			(at 139.7 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.7 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca5ae483-0099-444c-8de3-a5732dd46e44")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR0732")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR073")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR073")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 148.59 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84698f85-9d15-4424-bf9e-97f2e3f7f7f9")
-		(property "Reference" "C83"
-			(at 151.13 62.2362 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 151.13 64.7762 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 148.59 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 148.59 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 148.59 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5dc9d990-a5e6-4b6d-91dc-db09aebaf0b0")
-		)
-		(pin "1"
-			(uuid "41f049c6-cbeb-42fc-8c30-63860c8fe170")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "C91")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "C83")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "C91")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "C83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_BJT:MMBTA94")
-		(at 123.19 102.87 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "89197d5b-c085-4b9e-a6c1-43a8b249eb98")
-		(property "Reference" "Q2"
-			(at 123.19 109.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MMBTA94"
-			(at 123.19 111.76 90)
+		(property "Value" "MMBT2222A"
+			(at 115.57 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2233,7 +1635,283 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 121.285 107.95 0)
+			(at 117.475 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf"
+			(at 115.57 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "600mA Ic, 40V Vce, NPN Transistor, SOT-23"
+			(at 115.57 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 115.57 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 115.57 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "8f43b7e1-c529-4884-9ae8-16ae21a943b4")
+		)
+		(pin "1"
+			(uuid "5aefc3ab-9990-428a-b4b1-9ba90d8a00a0")
+		)
+		(pin "2"
+			(uuid "d32c4dac-c11d-40cd-981d-227d0015490b")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "Q18")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "Q13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c2d6441-91c3-4dc0-ba26-c673179e2b33")
+		(property "Reference" "#PWR0103"
+			(at 121.92 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "931b24e6-567f-44b1-bf04-0638b064705e")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6cf8733d-0cad-4aa4-9596-3c7cd053098e")
+		(property "Reference" "#PWR0102"
+			(at 121.92 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b8cd926-98b1-4f9f-8ea0-25921705abaf")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:MMBTA94")
+		(at 105.41 69.85 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73290b9d-63ee-40d6-826c-e14e8501d4fe")
+		(property "Reference" "Q11"
+			(at 105.41 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MMBTA94"
+			(at 105.41 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 103.505 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2246,7 +1924,7 @@
 			)
 		)
 		(property "Datasheet" "https://diotec.com/request/datasheet/mmbta92.pdf"
-			(at 123.19 102.87 0)
+			(at 105.41 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2258,7 +1936,29 @@
 			)
 		)
 		(property "Description" "0.3A Ic, 400V Vce, PNP High Voltage Transistor, SOT-23"
-			(at 123.19 102.87 0)
+			(at 105.41 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 105.41 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 105.41 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2269,40 +1969,30 @@
 			)
 		)
 		(pin "2"
-			(uuid "42a6dd2a-9867-4dd9-ab9d-dfa9a0710616")
+			(uuid "ea93af0d-c5eb-409a-b414-86cba7fc5c71")
 		)
 		(pin "3"
-			(uuid "d253f3f4-7a57-4a8a-b4b7-4fb199841213")
+			(uuid "2d12c3e3-c5c4-43b0-b8f3-491e369f8f53")
 		)
 		(pin "1"
-			(uuid "d78854ab-58f1-4086-8c5d-f7e7c0964fc0")
+			(uuid "9dc9f1b3-96b0-41e5-82a1-67bc586a1117")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q12")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "Q16")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q2")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q12")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q2")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "Q11")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:MMBT2222A")
-		(at 175.26 105.41 0)
+		(lib_id "Device:C_Small")
+		(at 130.81 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2311,9 +2001,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8d2a5a2b-3b40-422e-a2a8-63819f103527")
-		(property "Reference" "Q5"
-			(at 180.34 104.1399 0)
+		(uuid "7edd71fb-a849-45cc-8b02-cd3385762cc3")
+		(property "Reference" "C55"
+			(at 133.35 73.6662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2323,8 +2013,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMBT2222A"
-			(at 180.34 106.6799 0)
+		(property "Value" "0.1uF"
+			(at 133.35 76.2062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2334,33 +2024,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 180.34 107.315 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf"
-			(at 175.26 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "600mA Ic, 40V Vce, NPN Transistor, SOT-23"
-			(at 175.26 105.41 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 130.81 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2370,33 +2035,254 @@
 				)
 			)
 		)
-		(pin "3"
-			(uuid "52280f17-e2bd-4d1f-82b8-15f7cee0bc67")
+		(property "Datasheet" ""
+			(at 130.81 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "1"
-			(uuid "00d9ea44-0214-4808-9086-089301ff6bd3")
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 130.81 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 130.81 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 130.81 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "9683c997-7153-47b0-b771-23f7766b90a5")
+			(uuid "286c5c1a-bb1f-42e7-a980-b433a3ef17f7")
+		)
+		(pin "1"
+			(uuid "c16a4176-0434-40b7-a851-800d95ba08ee")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q15")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "C57")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q5")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "C55")
 					(unit 1)
 				)
 			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q15")
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 130.81 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c2d3fae-1b07-4019-ad95-e8656c28a37c")
+		(property "Reference" "C56"
+			(at 133.35 118.1162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 133.35 120.6562 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 130.81 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2bd7dba9-c0e9-4cc8-8c97-913d0e738517")
+		)
+		(pin "1"
+			(uuid "e7b18620-d186-4808-845c-cd956de49424")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "C58")
 					(unit 1)
 				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q5")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 130.81 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d8955b1-3b4f-47df-a57a-f1276e3f4ac1")
+		(property "Reference" "#PWR0105"
+			(at 130.81 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 130.81 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "075c4136-6667-454e-b035-77356e3ad50f")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -2404,7 +2290,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 123.19 95.25 0)
+		(at 115.57 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2413,9 +2299,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "978e0d56-286f-4213-aa25-8f79723c9c46")
-		(property "Reference" "R77"
-			(at 125.73 93.9799 0)
+		(uuid "a3eecb0d-681d-40e5-be88-0ad8b727c3f0")
+		(property "Reference" "R52"
+			(at 118.11 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2426,7 +2312,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 125.73 96.5199 0)
+			(at 118.11 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2437,7 +2323,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 123.19 95.25 0)
+			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2448,7 +2334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 95.25 0)
+			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,7 +2345,29 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 123.19 95.25 0)
+			(at 115.57 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 115.57 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2470,213 +2378,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "1f219972-9f68-44a9-9928-94abd1dbd6b5")
+			(uuid "606e9875-a5c2-4127-8e2f-9d48f16b1fb5")
 		)
 		(pin "2"
-			(uuid "8fbd3b3e-1c25-4170-9fe4-52d5c4524437")
+			(uuid "3ba3ccb0-2b19-41c7-9452-dd375f570877")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R95")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "R59")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R77")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R95")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R77")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 139.7 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a2474695-a15d-4c2e-b694-2f6710ed76d9")
-		(property "Reference" "#PWR074"
-			(at 139.7 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.7 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3274c1c9-dc32-466c-8cff-da03bb4ed100")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR0742")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR074")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR074")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR059")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 177.8 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dc971cc5-e69a-4dd2-912c-f8bb5b254fc3")
-		(property "Reference" "#PWR0772"
-			(at 177.8 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 177.8 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "514f7fda-60b1-4a08-976b-dfca86053be5")
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR077")
-					(unit 1)
-				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR0772")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR077")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR062")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -2684,7 +2398,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 167.64 105.41 90)
+		(at 149.86 116.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2693,9 +2407,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e1528952-4cf8-430f-a8d2-b8b69005db6c")
-		(property "Reference" "R82"
-			(at 167.64 100.33 90)
+		(uuid "ab3d9f95-00cb-4a2e-8e2c-1ab36c10fbad")
+		(property "Reference" "R56"
+			(at 149.86 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2705,7 +2419,7 @@
 			)
 		)
 		(property "Value" "100kR"
-			(at 167.64 102.87 90)
+			(at 149.86 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2715,7 +2429,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 167.64 105.41 0)
+			(at 149.86 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2726,7 +2440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 105.41 0)
+			(at 149.86 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2737,7 +2451,29 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 167.64 105.41 0)
+			(at 149.86 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 149.86 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 149.86 116.84 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2748,29 +2484,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "1fa7ad3c-3701-4eb1-bf1d-b2316d3691ed")
+			(uuid "ef49fda4-51ef-4daa-9799-738e0d4aa1ed")
 		)
 		(pin "2"
-			(uuid "35dde245-9572-4027-b11c-ab27fa4e820c")
+			(uuid "74a033e8-4825-4e6a-87b2-8c4b095abc42")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R100")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "R63")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R82")
-					(unit 1)
-				)
-			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "R100")
-					(unit 1)
-				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "R82")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -2778,7 +2504,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:MMBT2222A")
-		(at 133.35 107.95 90)
+		(at 115.57 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2787,9 +2513,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f03871a5-184c-4001-8834-9fa642c07a35")
-		(property "Reference" "Q4"
-			(at 133.35 99.06 90)
+		(uuid "b39693f4-2b52-4498-8e75-fa3d0904908a")
+		(property "Reference" "Q14"
+			(at 115.57 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2799,7 +2525,7 @@
 			)
 		)
 		(property "Value" "MMBT2222A"
-			(at 133.35 101.6 90)
+			(at 115.57 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2809,7 +2535,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 135.255 102.87 0)
+			(at 117.475 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2822,7 +2548,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf"
-			(at 133.35 107.95 0)
+			(at 115.57 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2834,7 +2560,29 @@
 			)
 		)
 		(property "Description" "600mA Ic, 40V Vce, NPN Transistor, SOT-23"
-			(at 133.35 107.95 0)
+			(at 115.57 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 115.57 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 115.57 119.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2845,32 +2593,402 @@
 			)
 		)
 		(pin "3"
-			(uuid "40de2797-bf1f-4f76-b9ca-cebdb5836e5a")
+			(uuid "f277453f-24dd-4504-8926-6d02071d09e8")
 		)
 		(pin "1"
-			(uuid "bb2fe78c-e000-4ce2-bf20-643949652ad0")
+			(uuid "d21d9c72-ca33-4ec5-a16f-0f7f5e490d86")
 		)
 		(pin "2"
-			(uuid "e1f3d182-770c-48ff-a644-e80e47b7de15")
+			(uuid "c0186b87-502e-4446-a59e-3670703056ab")
 		)
 		(instances
 			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q14")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "Q19")
 					(unit 1)
 				)
-				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q4")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "Q14")
 					(unit 1)
 				)
 			)
-			(project "Motor_Board"
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "Q14")
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 121.92 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b3a78363-1a72-41e5-a883-93a9be6a77af")
+		(property "Reference" "R54"
+			(at 124.46 73.6599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5kR"
+			(at 124.46 76.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "717066c6-3590-4ad6-8e1b-c26ec4e0c76d")
+		)
+		(pin "2"
+			(uuid "48eaad56-4670-4f47-b875-3baabb66868e")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "R61")
 					(unit 1)
 				)
-				(path "/d7d0f7d4-8110-4216-9844-dccfc884190c/74efa67d-1161-4449-a621-a0b18560174c/87580c9a-6319-43e3-b95c-9a6b5109d28e/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "Q4")
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b91fbc2d-f430-4abe-b214-5df0c4326fa2")
+		(property "Reference" "#PWR0106"
+			(at 160.02 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e6929e5-28a8-41a7-98ee-eff30270d27c")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 130.81 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c44865fc-d8d2-4549-bfb4-0cc79984f0f0")
+		(property "Reference" "#PWR0104"
+			(at 130.81 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 130.81 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6bf801a-5df3-4540-9480-dfb3321d258d")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 105.41 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e10589e3-2865-4963-8320-64fb474e242e")
+		(property "Reference" "R51"
+			(at 107.95 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kR"
+			(at 107.95 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 105.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 105.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 105.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 105.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f83d259-1e9e-472c-9e11-233e5acdbcdb")
+		)
+		(pin "2"
+			(uuid "0176f657-8771-4337-9d23-e6ad9cdced2b")
+		)
+		(instances
+			(project "communications_board_v0.1"
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/4c22149a-f277-4cda-98a6-14c4c0beef91"
+					(reference "R58")
+					(unit 1)
+				)
+				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/f1b33ac1-0279-4db3-91f5-67f9b51a9f47"
+					(reference "R51")
 					(unit 1)
 				)
 			)
