@@ -1302,7 +1302,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ECSTXO20CSMV4260ANTR"
+		(property "Footprint" "CubeSat_Footprints:ECSTXO20CSMV4260ANTR"
 			(at 66.04 127.94 0)
 			(hide yes)
 			(show_name no)
@@ -1474,7 +1474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QFN48_PQ_MCH"
+		(property "Footprint" "CubeSat_Footprints:QFN48_PQ_MCH"
 			(at 86.36 63.5 0)
 			(hide yes)
 			(show_name no)

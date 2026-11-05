@@ -19206,50 +19206,6 @@
 		)
 		(uuid "0381e503-7f4d-48ff-bf8c-ee2f01c94677")
 	)
-	(hierarchical_label "MCU1_M3_HallA"
-		(shape input)
-		(at 195.58 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "08bb907c-07b2-4d72-a7d8-6328c9d15548")
-	)
-	(hierarchical_label "MCU1_M4_En"
-		(shape input)
-		(at 203.2 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1290a24e-56e4-4b81-84cf-6c37cb896a88")
-	)
-	(hierarchical_label "MCU2_M2_En"
-		(shape input)
-		(at 229.87 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "132b83d8-b6c5-4d23-be16-557ba9e3e90e")
-	)
-	(hierarchical_label "MCU1_M1_pwmB"
-		(shape input)
-		(at 210.82 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "13f81eb8-278d-434d-8520-5c68c8f86cd7")
-	)
 	(hierarchical_label "MCU1_M1_IB"
 		(shape input)
 		(at 198.12 39.37 90)
@@ -19271,17 +19227,6 @@
 			(justify left)
 		)
 		(uuid "194952a7-eb53-44a7-ac91-f8714531ac89")
-	)
-	(hierarchical_label "MCU1_M4_pwmC"
-		(shape input)
-		(at 162.56 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1962f1e7-6219-4159-bc1f-b2378d44a183")
 	)
 	(hierarchical_label "MCU2_M2_IB"
 		(shape input)
@@ -19327,17 +19272,6 @@
 		)
 		(uuid "2c0a7337-c2f4-4dc5-b510-af12c6f4a334")
 	)
-	(hierarchical_label "MCU1_M1_Fault"
-		(shape input)
-		(at 134.62 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "320c2701-a1d0-4563-adb8-8bbe8da8c94e")
-	)
 	(hierarchical_label "MCU2_M1_Fault"
 		(shape input)
 		(at 138.43 208.28 270)
@@ -19360,39 +19294,6 @@
 		)
 		(uuid "38c195bc-7dae-47b8-b764-a8936c2b1e59")
 	)
-	(hierarchical_label "MCU2_M4_pwmB"
-		(shape input)
-		(at 173.99 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3d7e9475-4d0b-466b-bfef-77e65554c426")
-	)
-	(hierarchical_label "MCU2_M4_HallC"
-		(shape input)
-		(at 163.83 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "40df0a9b-8285-4594-9554-6ca51f074d3c")
-	)
-	(hierarchical_label "MCU1_M4_Kill"
-		(shape input)
-		(at 152.4 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "411cab9f-20ff-44df-971b-416abbc260df")
-	)
 	(hierarchical_label "MCU2_M3_Fault"
 		(shape input)
 		(at 143.51 208.28 270)
@@ -19403,94 +19304,6 @@
 			(justify right)
 		)
 		(uuid "430b0f3b-70f8-4ae8-b66b-0dd3a6348b23")
-	)
-	(hierarchical_label "MCU1_M2_pwmB"
-		(shape input)
-		(at 157.48 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "45c4121d-d748-4dea-b820-add4182b9e25")
-	)
-	(hierarchical_label "MCU1_M4_pwmA"
-		(shape input)
-		(at 167.64 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4c842415-c3ef-481e-b7c6-275f384a8ad1")
-	)
-	(hierarchical_label "MCU1_M3_En"
-		(shape input)
-		(at 205.74 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4deb8912-adce-4577-af90-874922ba6a8b")
-	)
-	(hierarchical_label "MCU1_M2_HallB"
-		(shape input)
-		(at 190.5 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "532914f4-8401-4948-b028-8199d151cece")
-	)
-	(hierarchical_label "MCU1_M2_Kill"
-		(shape input)
-		(at 147.32 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "564baee6-a360-4692-abd2-14169ea40436")
-	)
-	(hierarchical_label "MCU1_M2_HallC"
-		(shape input)
-		(at 193.04 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "595578fa-21e5-421f-9c46-5ae0d26eb6a2")
-	)
-	(hierarchical_label "MCU1_M3_Kill"
-		(shape input)
-		(at 149.86 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5e54c834-d46a-40c2-b71c-fa2d6b6c4218")
-	)
-	(hierarchical_label "MCU2_M3_pwmB"
-		(shape input)
-		(at 217.17 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5eac6c1f-674f-4265-949e-07b446c19f10")
 	)
 	(hierarchical_label "MUX_SEL"
 		(shape input)
@@ -19503,72 +19316,6 @@
 		)
 		(uuid "61ff34c4-7e0e-4d24-9cef-2475d89491c3")
 	)
-	(hierarchical_label "MCU2_M3_HallA"
-		(shape input)
-		(at 199.39 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6359155a-d1a8-4362-b9a0-29e1742a242d")
-	)
-	(hierarchical_label "MCU1_M1_En"
-		(shape input)
-		(at 218.44 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "63773271-0458-4467-867a-60fdc41fa942")
-	)
-	(hierarchical_label "MCU1_M2_pwmC"
-		(shape input)
-		(at 154.94 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6488bc96-72f8-4e50-a0b2-c857d37cdc0b")
-	)
-	(hierarchical_label "MCU2_M4_pwmA"
-		(shape input)
-		(at 171.45 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "68258cbf-c76b-4f36-9f9c-1636024efdaf")
-	)
-	(hierarchical_label "MCU2_M2_pwmB"
-		(shape input)
-		(at 161.29 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "68870b9a-9c15-40da-a39e-da650d40d7f2")
-	)
-	(hierarchical_label "MCU2_M2_pwmC"
-		(shape input)
-		(at 158.75 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6bb8c5ec-279f-4156-8bab-bd18dc389a04")
-	)
 	(hierarchical_label "MCU2_M2_Fault"
 		(shape input)
 		(at 140.97 208.28 270)
@@ -19579,61 +19326,6 @@
 			(justify right)
 		)
 		(uuid "6deed339-4276-468d-a665-fe4823a704d7")
-	)
-	(hierarchical_label "MCU1_M1_HallC"
-		(shape input)
-		(at 185.42 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6dfe23fb-a439-4022-995f-37a9158448be")
-	)
-	(hierarchical_label "MCU2_M4_En"
-		(shape input)
-		(at 207.01 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "70997ca8-67bf-4dcd-9c72-88c882da5680")
-	)
-	(hierarchical_label "MCU1_M3_Fault"
-		(shape input)
-		(at 139.7 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "723745d9-737a-449f-90c6-515dbf1bc81a")
-	)
-	(hierarchical_label "MCU2_M1_pwmC"
-		(shape input)
-		(at 217.17 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "737130a7-d944-4809-bc9d-415936f7cb53")
-	)
-	(hierarchical_label "MCU2_M1_En"
-		(shape input)
-		(at 222.25 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7aebae56-9063-406f-b17f-8e18fb2e1733")
 	)
 	(hierarchical_label "MCU1_M3_IB"
 		(shape input)
@@ -19657,39 +19349,6 @@
 		)
 		(uuid "7c474489-bf09-412e-821d-1d2f38432f08")
 	)
-	(hierarchical_label "Motor_1_VCC"
-		(shape input)
-		(at 27.94 133.35 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "80da3d47-c86b-4267-813d-969551ea8a90")
-	)
-	(hierarchical_label "MCU1_M4_Fault"
-		(shape input)
-		(at 142.24 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8138873a-3ce5-4844-be73-eafeefc9d516")
-	)
-	(hierarchical_label "MCU1_M4_HallB"
-		(shape input)
-		(at 157.48 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8655e2a6-b41b-43bb-8dda-80348f0f674b")
-	)
 	(hierarchical_label "MCU2_M1_IA"
 		(shape input)
 		(at 199.39 162.56 90)
@@ -19712,28 +19371,6 @@
 		)
 		(uuid "93703846-9d5b-4399-81f2-9298f24f86f5")
 	)
-	(hierarchical_label "MCU2_M3_En"
-		(shape input)
-		(at 209.55 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "93af1c9c-f033-4157-886a-ab578627ae03")
-	)
-	(hierarchical_label "MCU1_M4_HallA"
-		(shape input)
-		(at 154.94 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "959cf588-3e49-42ee-b3fd-9bb170650841")
-	)
 	(hierarchical_label "MCU_MR"
 		(shape input)
 		(at 402.59 46.99 0)
@@ -19744,39 +19381,6 @@
 			(justify left)
 		)
 		(uuid "96e23315-c75b-44c7-95e2-8a9feb5fa332")
-	)
-	(hierarchical_label "MCU2_M1_HallB"
-		(shape input)
-		(at 184.15 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "99ee4134-6804-43d8-9fa4-68aeefbb822b")
-	)
-	(hierarchical_label "MCU1_M2_Fault"
-		(shape input)
-		(at 137.16 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9cfa7f61-bb6d-4386-961c-fc11e19a5c0d")
-	)
-	(hierarchical_label "MCU2_M4_pwmC"
-		(shape input)
-		(at 166.37 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9e8cfa31-ad9f-4284-9f92-fcd155d953f7")
 	)
 	(hierarchical_label "MCU1_M1_IA"
 		(shape input)
@@ -19789,50 +19393,6 @@
 		)
 		(uuid "a06025b7-5bd2-4537-973c-8c9747f4a811")
 	)
-	(hierarchical_label "MCU2_M4_HallA"
-		(shape input)
-		(at 158.75 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a0af88b5-7fd1-469c-99ea-050324c6a27a")
-	)
-	(hierarchical_label "MCU2_M2_HallB"
-		(shape input)
-		(at 194.31 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a2969099-2503-4aff-946a-5d2aa5a27216")
-	)
-	(hierarchical_label "Motor_4_VCC"
-		(shape input)
-		(at 22.86 133.35 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a3dd168b-0122-4432-905b-1ffeb282e4b6")
-	)
-	(hierarchical_label "MCU2_M3_pwmA"
-		(shape input)
-		(at 219.71 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a74ac384-0d2c-427f-ae16-fad82701aaf9")
-	)
 	(hierarchical_label "MCU2_M4_Fault"
 		(shape input)
 		(at 146.05 208.28 270)
@@ -19843,50 +19403,6 @@
 			(justify right)
 		)
 		(uuid "a7b11c86-f9e7-479f-a49b-ef713fbcdcbb")
-	)
-	(hierarchical_label "MCU1_M3_pwmA"
-		(shape input)
-		(at 215.9 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b18fc650-7fb4-47fb-b818-5036c8f999b6")
-	)
-	(hierarchical_label "MCU1_M3_HallC"
-		(shape input)
-		(at 200.66 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b29ce09d-38cd-426c-8575-d3f2a2ad9f1d")
-	)
-	(hierarchical_label "MCU1_M3_pwmC"
-		(shape input)
-		(at 210.82 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b2e2fcbc-e98b-487f-9262-682f65d58357")
-	)
-	(hierarchical_label "MCU1_M3_pwmB"
-		(shape input)
-		(at 213.36 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b98d9c13-9ceb-40e6-a9a0-895f36e3862d")
 	)
 	(hierarchical_label "MCU2_M1_IB"
 		(shape input)
@@ -19899,17 +19415,6 @@
 		)
 		(uuid "b9908202-6362-4e09-9ab0-d7281522d021")
 	)
-	(hierarchical_label "MCU1_M2_En"
-		(shape input)
-		(at 226.06 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bcfb78a4-fa96-41d8-9525-b57fdff4d636")
-	)
 	(hierarchical_label "MCU2_M4_IA"
 		(shape input)
 		(at 130.81 162.56 90)
@@ -19920,17 +19425,6 @@
 			(justify left)
 		)
 		(uuid "bf4d8e55-4829-4ab7-a969-2363872c2906")
-	)
-	(hierarchical_label "MCU2_M1_HallA"
-		(shape input)
-		(at 181.61 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c149ca3b-60e3-4e80-ac1f-2a52ce6c5b1f")
 	)
 	(hierarchical_label "MCU1_M4_IB"
 		(shape input)
@@ -19954,50 +19448,6 @@
 		)
 		(uuid "c39c9ff7-5df1-426b-a70e-f584a7794b6e")
 	)
-	(hierarchical_label "MCU2_M3_HallC"
-		(shape input)
-		(at 204.47 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c3d79727-a797-4dca-8964-6f6903009e1f")
-	)
-	(hierarchical_label "Motor_3_VCC"
-		(shape input)
-		(at 25.4 133.35 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c5248269-9ce4-4f6d-b1c8-56cf5ca23af3")
-	)
-	(hierarchical_label "MCU2_M1_pwmB"
-		(shape input)
-		(at 214.63 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c736237c-d1ef-4b3d-9d12-7ad3abfbfb55")
-	)
-	(hierarchical_label "MCU2_M1_pwmA"
-		(shape input)
-		(at 212.09 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c744f0ec-fe5b-4391-bfd0-c14252214d2c")
-	)
 	(hierarchical_label "MUX_3V3"
 		(shape input)
 		(at 402.59 62.23 0)
@@ -20008,72 +19458,6 @@
 			(justify left)
 		)
 		(uuid "ce933fcf-30ae-4424-b811-e4df96d8d4ca")
-	)
-	(hierarchical_label "MCU1_M4_HallC"
-		(shape input)
-		(at 160.02 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ceae03ad-465a-4d30-9d44-2e5b9a7bad96")
-	)
-	(hierarchical_label "MCU2_M1_HallC"
-		(shape input)
-		(at 189.23 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cf12d904-e46e-4d9f-8a6d-ba5c8c7eed4b")
-	)
-	(hierarchical_label "MCU1_M1_pwmC"
-		(shape input)
-		(at 213.36 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d5dea897-ac5e-4708-8511-edd4efb6ade5")
-	)
-	(hierarchical_label "MCU2_M3_HallB"
-		(shape input)
-		(at 201.93 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d62f4ed1-3472-4c53-82c5-43469c56e34f")
-	)
-	(hierarchical_label "MCU2_M2_HallC"
-		(shape input)
-		(at 196.85 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d76076dc-e5c0-40db-8bf6-8a5ede1141c7")
-	)
-	(hierarchical_label "MCU1_M4_pwmB"
-		(shape input)
-		(at 170.18 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d7771f40-6548-4adf-8dfb-39ff820165fb")
 	)
 	(hierarchical_label "MCU2_M2_IA"
 		(shape input)
@@ -20086,72 +19470,6 @@
 		)
 		(uuid "d7f9162b-8d47-4443-9ac9-879b48cb4270")
 	)
-	(hierarchical_label "MCU1_M1_pwmA"
-		(shape input)
-		(at 208.28 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d91307ae-a57e-4855-bda1-f2d6de933c5b")
-	)
-	(hierarchical_label "MCU1_M1_HallB"
-		(shape input)
-		(at 180.34 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d9d25d71-0c11-4483-8d92-306887258145")
-	)
-	(hierarchical_label "MCU2_M4_HallB"
-		(shape input)
-		(at 161.29 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "da0754fb-1dca-4a3e-9dcc-aa441e3d0054")
-	)
-	(hierarchical_label "MCU2_M2_HallA"
-		(shape input)
-		(at 191.77 208.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "dc39848e-f918-45e4-85d7-d82eb8804c34")
-	)
-	(hierarchical_label "Motor_2_VCC"
-		(shape input)
-		(at 30.48 133.35 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "dd1d4600-897b-4d6c-9eb4-d5c5d9a94d50")
-	)
-	(hierarchical_label "MCU1_M2_pwmA"
-		(shape input)
-		(at 165.1 39.37 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "df44ec38-d738-4821-a9de-2a3da742a6ac")
-	)
 	(hierarchical_label "MCU2_M4_IB"
 		(shape input)
 		(at 133.35 162.56 90)
@@ -20163,50 +19481,6 @@
 		)
 		(uuid "e8b41d3b-fd7f-418b-bbe2-d0afa823bfcb")
 	)
-	(hierarchical_label "MCU1_M2_HallA"
-		(shape input)
-		(at 187.96 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e8c851b0-d2a8-4887-aa4c-5bb354f14924")
-	)
-	(hierarchical_label "MCU1_M1_Kill"
-		(shape input)
-		(at 144.78 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ee3101f8-59cd-4f38-aad2-933868f6ceff")
-	)
-	(hierarchical_label "MCU2_M2_pwmA"
-		(shape input)
-		(at 168.91 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ef5cb94d-47cc-48a3-8fa4-57c7688c05b1")
-	)
-	(hierarchical_label "MCU1_M3_HallB"
-		(shape input)
-		(at 198.12 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f736e660-fb04-4e4c-88ab-fd4baf12e96c")
-	)
 	(hierarchical_label "MCU1_M2_IA"
 		(shape input)
 		(at 200.66 39.37 90)
@@ -20217,28 +19491,6 @@
 			(justify left)
 		)
 		(uuid "f9fef440-640e-4e68-9f6a-af1e7c9f1c4f")
-	)
-	(hierarchical_label "MCU1_M1_HallA"
-		(shape input)
-		(at 177.8 85.09 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fa1f6b8b-8334-4693-809d-328510d7c5ee")
-	)
-	(hierarchical_label "MCU2_M3_pwmC"
-		(shape input)
-		(at 214.63 162.56 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fdb073d6-6fe7-4aca-9510-095977a57b21")
 	)
 	(hierarchical_label "MCU1_M2_IB"
 		(shape input)
@@ -21560,7 +20812,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18056ab3-e18c-4a30-bc02-296f8d4b15cf")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR0808"
 			(at 66.04 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -21621,7 +20873,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "#PWR08")
+					(reference "#PWR0808")
 					(unit 1)
 				)
 			)
@@ -24507,7 +23759,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3043d4e2-a105-40d6-b979-b67ef96f7b82")
-		(property "Reference" "Q1"
+		(property "Reference" "Q51"
 			(at 55.88 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24588,7 +23840,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "Q1")
+					(reference "Q51")
 					(unit 1)
 				)
 			)
@@ -25038,7 +24290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "381fdf03-410b-4dfc-87f8-8025393196ee")
-		(property "Reference" "Q2"
+		(property "Reference" "Q52"
 			(at 57.15 234.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25119,7 +24371,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "Q2")
+					(reference "Q52")
 					(unit 1)
 				)
 			)
@@ -25479,7 +24731,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "440ee0e1-1005-4f71-a68c-a4d926ed61a9")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR0909"
 			(at 86.36 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -25540,7 +24792,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "#PWR09")
+					(reference "#PWR0909")
 					(unit 1)
 				)
 			)
@@ -25754,7 +25006,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4630a219-82de-4c79-bc77-618fc99b8e6c")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR0124"
 			(at 99.06 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -25814,7 +25066,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "#PWR012")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -28068,7 +27320,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d32fb33-3909-4ef0-bdc4-c4cc59d05887")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR0132"
 			(at 101.6 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -28129,7 +27381,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "#PWR013")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -29969,7 +29221,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c1267e6-bc00-449e-9dde-73a73556b2df")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0142"
 			(at 105.41 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -30030,7 +29282,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "#PWR014")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -30713,7 +29965,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "838ffc71-3ac0-4ce2-ab54-95e9e7a16ce5")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0102"
 			(at 90.17 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -30774,7 +30026,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "#PWR010")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -39723,7 +38975,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec6e4a92-4e61-4bfd-a514-72a7db9def0c")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR0112"
 			(at 96.52 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -39783,7 +39035,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505"
-					(reference "#PWR011")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)

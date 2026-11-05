@@ -1552,7 +1552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f95301a-3bf4-4c63-b73d-1c389df7471c")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR0762"
 			(at 148.59 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -1616,7 +1616,7 @@
 					(unit 1)
 				)
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR076")
+					(reference "#PWR0762")
 					(unit 1)
 				)
 			)
@@ -1992,7 +1992,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR075")
+					(reference "#PWR0752")
 					(unit 1)
 				)
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
@@ -2084,7 +2084,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR073")
+					(reference "#PWR0732")
 					(unit 1)
 				)
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
@@ -2570,7 +2570,7 @@
 		(instances
 			(project "communications_board_v0.1"
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/49ad29e8-bcc7-40c3-a151-3f39be0947f4"
-					(reference "#PWR074")
+					(reference "#PWR0742")
 					(unit 1)
 				)
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
@@ -2602,7 +2602,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc971cc5-e69a-4dd2-912c-f8bb5b254fc3")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR0772"
 			(at 177.8 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2666,7 +2666,7 @@
 					(unit 1)
 				)
 				(path "/77b22a10-fded-410d-8be1-41dec397f473/28b35f1d-75bb-4797-b03b-c3d86d512505/505d5c9f-e9e9-4d2e-bb42-4608d70678c1"
-					(reference "#PWR077")
+					(reference "#PWR0772")
 					(unit 1)
 				)
 			)
