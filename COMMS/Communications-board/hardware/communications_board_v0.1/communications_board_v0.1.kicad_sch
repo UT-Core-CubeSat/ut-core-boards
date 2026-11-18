@@ -98,8 +98,8 @@
 		)
 	)
 	(sheet
-		(at 19.05 1484.63)
-		(size 330.454 268.732)
+		(at 8.89 -281.94)
+		(size 275.59 220.98)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -112,9 +112,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "400211c7-0970-4015-a6a2-f3624b5ffe8e")
-		(property "Sheetname" "Sensors_Monitoring"
-			(at 19.05 1483.9184 0)
+		(uuid "2ab68157-5ab5-4848-b090-74ea85afb2e9")
+		(property "Sheetname" "Sensors"
+			(at 8.89 -282.6516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -124,54 +124,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Sensors_Monitoring.kicad_sch"
-			(at 19.05 1753.9466 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "communications_board_v0.1"
-				(path "/77b22a10-fded-410d-8be1-41dec397f473"
-					(page "8")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 24.13 1178.56)
-		(size 320.294 273.304)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "9bf35586-fe87-4ca5-abfa-127ad73bcefa")
-		(property "Sheetname" "Power_Input"
-			(at 24.13 1177.8484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Power_Input.kicad_sch"
-			(at 24.13 1452.4486 0)
+		(property "Sheetfile" "Sensors.kicad_sch"
+			(at 8.89 -60.3754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
