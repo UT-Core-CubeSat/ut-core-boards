@@ -11258,270 +11258,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TPS2552DRVT-1_3"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IC"
-				(at 7.366 7.366 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "TPS2552DRVT-1"
-				(at 7.366 4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "SON65P200X200X80-7N"
-				(at 26.67 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-				(at 26.67 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "0.8"
-				(at 26.67 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "595-TPS2552DRVT-1"
-				(at 26.67 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-				(at 26.67 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Texas Instruments"
-				(at 26.67 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-				(at 26.67 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "TPS2552DRVT-1_3_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 25.4 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_out line
-					(at 0 0 0)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "ILIM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "~{FAULT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -5.08 180)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -2.54 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 0 180)
-					(length 5.08)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -17.78 90)
-					(length 5.08)
-					(name "EP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "TPS2553DRVT_1"
 			(pin_names
 				(offset 0.254)
@@ -15043,6 +14779,12 @@
 		(uuid "0bbaaa13-38f6-4279-b540-353acc3350cb")
 	)
 	(junction
+		(at 375.92 201.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c50ba8b-c634-4673-9a79-f33b4560ef5a")
+	)
+	(junction
 		(at 234.95 -139.7)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15169,6 +14911,12 @@
 		(uuid "1a8afd34-873b-4501-8a68-c90d31e393bc")
 	)
 	(junction
+		(at 360.68 219.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b6d947a-381e-402e-80c8-f0acd81956ab")
+	)
+	(junction
 		(at 175.26 -7.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15233,12 +14981,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1fa33b97-726c-4fea-906f-37bde0c8ce76")
-	)
-	(junction
-		(at 360.68 219.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1fc2bbef-1f74-460c-bb45-0a8a2a30645f")
 	)
 	(junction
 		(at 90.17 191.77)
@@ -15427,6 +15169,12 @@
 		(uuid "35782a2b-5fa9-4cc6-b7f2-1c9fa1a047a3")
 	)
 	(junction
+		(at 375.92 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36043e30-bbb1-4314-b4e6-9e7d0f565f4a")
+	)
+	(junction
 		(at 43.18 -53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15565,12 +15313,6 @@
 		(uuid "4908973f-8a52-44f6-bafe-db895b52dbda")
 	)
 	(junction
-		(at 375.92 201.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "49c727a2-8dd3-4787-b27c-70f1aff97131")
-	)
-	(junction
 		(at 90.17 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15679,6 +15421,12 @@
 		(uuid "56dec70e-5066-4407-afda-b3f66e209476")
 	)
 	(junction
+		(at 280.67 251.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "570294ec-baa9-44e3-86c5-cffe2e9adbdb")
+	)
+	(junction
 		(at 247.65 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15725,6 +15473,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a8f2b75-cf54-4043-9c0a-b990da0ddeca")
+	)
+	(junction
+		(at 295.91 233.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b914092-124e-4e0f-95a7-6ff104c18f83")
 	)
 	(junction
 		(at 331.47 69.85)
@@ -16231,12 +15985,6 @@
 		(uuid "9a36a9d1-2e31-49c4-b8ff-a7e76e4725fe")
 	)
 	(junction
-		(at 360.68 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9aae61c1-e668-4129-9bad-2690245711be")
-	)
-	(junction
 		(at 308.61 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16319,12 +16067,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7d93597-366f-4e7b-ba76-64848a4688f9")
-	)
-	(junction
-		(at 280.67 251.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7eb5ce4-5836-4c84-bff1-951a71a8fa3f")
 	)
 	(junction
 		(at 26.67 44.45)
@@ -16579,12 +16321,6 @@
 		(uuid "cb376d97-1e09-44dd-9ce6-776f9796224c")
 	)
 	(junction
-		(at 295.91 233.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cb9a8ab8-5d80-46a5-a589-c0e67db0a006")
-	)
-	(junction
 		(at 21.59 -66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16637,12 +16373,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d20caea8-2aac-4151-aad4-14943f6f50a3")
-	)
-	(junction
-		(at 375.92 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d303569b-1278-4784-8269-5fdec0934be0")
 	)
 	(junction
 		(at 195.58 -99.06)
@@ -16829,6 +16559,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e9d2c172-3c08-422d-95f4-ca9b1b5d86ea")
+	)
+	(junction
+		(at 360.68 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb20969c-15d6-4c0c-8e6e-0c64fbf1e405")
 	)
 	(junction
 		(at 86.36 82.55)
@@ -20726,16 +20462,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 219.71) (xy 360.68 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "489a14ff-61ae-48a8-a1e8-491510fe97d9")
-	)
-	(wire
-		(pts
 			(xy 234.95 -118.11) (xy 233.68 -118.11)
 		)
 		(stroke
@@ -22126,16 +21852,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 182.88) (xy 360.68 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66c9d781-c12d-42d6-bac5-52697ecffe01")
-	)
-	(wire
-		(pts
 			(xy 125.73 -63.5) (xy 125.73 -45.72)
 		)
 		(stroke
@@ -22853,6 +22569,16 @@
 			(type default)
 		)
 		(uuid "76258a87-02ea-4e9a-8024-fe7ae8149d18")
+	)
+	(wire
+		(pts
+			(xy 280.67 251.46) (xy 287.02 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76738791-3cd2-4481-8400-259666e8567c")
 	)
 	(wire
 		(pts
@@ -25266,16 +24992,6 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 251.46) (xy 280.67 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abe93639-ce90-45d3-a248-86addb494605")
-	)
-	(wire
-		(pts
 			(xy 52.07 82.55) (xy 53.34 82.55)
 		)
 		(stroke
@@ -25883,6 +25599,16 @@
 			(type default)
 		)
 		(uuid "b818ae25-4dd5-4a3f-8d4f-04dad69ba6a4")
+	)
+	(wire
+		(pts
+			(xy 360.68 182.88) (xy 367.03 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8361378-9d8a-4893-8618-d2f1a6f572cb")
 	)
 	(wire
 		(pts
@@ -28856,6 +28582,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 219.71) (xy 367.03 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9209be3-eb1d-4892-a472-ef95e1e487d9")
+	)
+	(wire
+		(pts
 			(xy 166.37 -238.76) (xy 175.26 -238.76)
 		)
 		(stroke
@@ -29265,7 +29001,7 @@
 		(uuid "097b05da-4865-421b-a279-eb44d1d9788e")
 	)
 	(label "MCU2_FRAM1_F"
-		(at 125.73 160.02 90)
+		(at 204.47 161.29 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31425,7 +31161,7 @@
 		(uuid "8595b4c7-e044-489c-8f67-f4568f4e109a")
 	)
 	(label "MCU2_FRAM3_F"
-		(at 115.57 160.02 90)
+		(at 199.39 161.29 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31795,7 +31531,7 @@
 		(uuid "9ebbb78a-1451-42b0-9f8a-0ef51728dab1")
 	)
 	(label "MCU2_FRAM2_F"
-		(at 118.11 160.02 90)
+		(at 201.93 161.29 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31935,7 +31671,7 @@
 		(uuid "a70b622f-f3a9-457b-a78f-9b997d00aafa")
 	)
 	(label "MCU1_FRAM2_F"
-		(at 114.3 36.83 90)
+		(at 198.12 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32045,7 +31781,7 @@
 		(uuid "b127d9ba-37cd-4750-8bc5-0fec52c17faf")
 	)
 	(label "MCU1_FRAM1_F"
-		(at 121.92 36.83 90)
+		(at 200.66 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32825,7 +32561,7 @@
 		(uuid "dabf2ef7-4905-4b4b-ace6-83ff661ae361")
 	)
 	(label "MCU1_FRAM3_F"
-		(at 111.76 36.83 90)
+		(at 195.58 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -33424,6 +33160,17 @@
 		)
 		(uuid "fe9a8214-13f8-40df-8aec-a9bb2e24a02e")
 	)
+	(hierarchical_label "MCU2_SPI1_SCK"
+		(shape input)
+		(at 118.11 160.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "01f24062-5d7d-4785-a8a3-0b1061cf4601")
+	)
 	(hierarchical_label "MUX_SEL"
 		(shape input)
 		(at 396.24 34.29 0)
@@ -33434,6 +33181,17 @@
 			(justify left)
 		)
 		(uuid "09ebbe01-f972-4c4a-a6a0-7cd9966446c6")
+	)
+	(hierarchical_label "MCU2_SPI1_MISO"
+		(shape input)
+		(at 130.81 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0f346cfe-6adf-4276-aab6-4eb7947da76a")
 	)
 	(hierarchical_label "Motor_3_VCC"
 		(shape input)
@@ -33446,6 +33204,17 @@
 		)
 		(uuid "38dbaa2b-78c0-43dd-9e51-98b523e58056")
 	)
+	(hierarchical_label "MCU1_SPI1_SCK"
+		(shape input)
+		(at 114.3 36.83 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "39ea1084-c6d2-4aee-9b8b-8eca621136ad")
+	)
 	(hierarchical_label "Motor_1_VCC"
 		(shape input)
 		(at 27.94 132.08 270)
@@ -33456,6 +33225,50 @@
 			(justify right)
 		)
 		(uuid "4313ff7e-cf40-4467-96f5-77960426fa81")
+	)
+	(hierarchical_label "MCU2_SPI1_MOSI"
+		(shape input)
+		(at 133.35 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "476fd14e-a7ca-4dc7-a094-13011c9453e7")
+	)
+	(hierarchical_label "MCU1_SPI1_NSS"
+		(shape input)
+		(at 121.92 36.83 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "573e6896-7e63-4f55-8994-18577ce10bd3")
+	)
+	(hierarchical_label "MCU2_SPI1_NSS"
+		(shape input)
+		(at 125.73 160.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "586f49dd-39b7-466d-9249-7c777efcf266")
+	)
+	(hierarchical_label "MCU1_SPI1_MISO"
+		(shape input)
+		(at 127 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6cb38953-d19f-4172-b972-63f22c6f028e")
 	)
 	(hierarchical_label "MUX_3V3"
 		(shape input)
@@ -33512,16 +33325,16 @@
 		)
 		(uuid "c7d44077-b3df-49cc-869d-2eb0b141a5c1")
 	)
-	(hierarchical_label "MCU2_M2_En"
+	(hierarchical_label "MCU1_SPI1_MOSI"
 		(shape input)
-		(at 229.87 161.29 90)
+		(at 129.54 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "fea5c07c-f8d0-4b69-ba25-762f37b911e3")
+		(uuid "cba10119-6f0e-42bf-952a-9c9b73338e68")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -33854,6 +33667,184 @@
 			(project "Motor_Board_V4"
 				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc/a0ac34f5-ac56-422c-9b39-d505646240fc"
 					(reference "R7_FAULT3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:TPS2553DRVT")
+		(at 280.67 238.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03510f90-bd92-4cc7-b8d9-ea8eb6bb96ad")
+		(property "Reference" "IC6"
+			(at 281.178 237.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TPS2553DRVT"
+			(at 280.67 240.538 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "TPS2552DRVT-1:TPS2552DRVT-1"
+			(at 281.178 223.012 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tps2553"
+			(at 280.67 220.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 280.67 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.8"
+			(at 307.34 633.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "595-TPS2552DRVT-1"
+			(at 307.34 733.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
+			(at 307.34 833.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 307.34 933.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
+			(at 307.34 1033.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 280.67 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 280.67 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0e9c449-193d-46a6-befc-e2bd000a29d5")
+		)
+		(pin "3"
+			(uuid "beb01fd3-af23-4480-851c-4bc6664d1979")
+		)
+		(pin "4"
+			(uuid "f7ed2535-9b4d-4c39-b627-4cdcf4352d8f")
+		)
+		(pin "5"
+			(uuid "adcfb280-189a-4ce5-af69-1673a022fd16")
+		)
+		(pin "2"
+			(uuid "b3f5926a-bf98-4bd1-9958-6479924c3664")
+		)
+		(pin "6"
+			(uuid "a0574932-359b-4090-b19f-f9e4cf9a61ec")
+		)
+		(pin "7"
+			(uuid "3305e1e8-f14a-4c23-87d5-02ff1e31af95")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc/a0ac34f5-ac56-422c-9b39-d505646240fc"
+					(reference "IC6")
 					(unit 1)
 				)
 			)
@@ -37957,9 +37948,8 @@
 		)
 	)
 	(symbol
-		(lib_name "TPS2552DRVT-1_3")
-		(lib_id "TPS2552DRVT-1:TPS2552DRVT-1")
-		(at 265.43 233.68 0)
+		(lib_id "CubeSat:TPS2553DRVT")
+		(at 360.68 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37967,53 +37957,53 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1a4eb72a-dae1-4692-b07f-2c5b5ea32708")
-		(property "Reference" "IC13"
-			(at 288.544 244.602 0)
+		(uuid "1ae1e3d3-a124-406e-8e45-e16ab6016c8e")
+		(property "Reference" "IC7"
+			(at 360.172 204.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 			)
 		)
-		(property "Value" "TPS2552DRVT-1"
-			(at 280.67 241.554 0)
+		(property "Value" "TPS2553DRVT"
+			(at 360.934 208.788 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 			)
 		)
 		(property "Footprint" "TPS2552DRVT-1:TPS2552DRVT-1"
-			(at 292.1 328.6 0)
+			(at 361.188 191.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
-				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-			(at 292.1 428.6 0)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tps2553"
+			(at 360.68 188.722 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
-				(justify left top)
 			)
 		)
 		(property "Description" ""
-			(at 265.43 233.68 0)
+			(at 360.68 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38024,7 +38014,7 @@
 			)
 		)
 		(property "Height" "0.8"
-			(at 292.1 628.6 0)
+			(at 387.35 601.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38036,7 +38026,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TPS2552DRVT-1"
-			(at 292.1 728.6 0)
+			(at 387.35 701.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38048,7 +38038,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-			(at 292.1 828.6 0)
+			(at 387.35 801.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38060,7 +38050,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 292.1 928.6 0)
+			(at 387.35 901.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38072,7 +38062,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-			(at 292.1 1028.6 0)
+			(at 387.35 1001.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38083,31 +38073,53 @@
 				(justify left top)
 			)
 		)
-		(pin "2"
-			(uuid "7bed802d-5005-43b8-9115-ec018b11217b")
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 360.68 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "6"
-			(uuid "37dae913-bdec-43ff-b002-b93aefd1b5e6")
+		(property "Sim.Device" ""
+			(at 360.68 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "29c9205c-38bf-4a79-9fe6-353366a2c36b")
-		)
-		(pin "7"
-			(uuid "7401c3ef-7e30-4deb-9135-08e59769c053")
+			(uuid "f04745b5-f4aa-487c-bb4e-d78ee169ac7f")
 		)
 		(pin "3"
-			(uuid "504b711f-e6d3-45e9-ac3f-942a5f1b5d81")
+			(uuid "18307d0b-835d-4522-a097-749b0076802d")
 		)
 		(pin "4"
-			(uuid "6212c233-18ff-4ed3-9876-3070c44587eb")
+			(uuid "b0d042ab-5dd6-488f-8105-5b6bfd19eb4c")
 		)
 		(pin "5"
-			(uuid "2c9b1275-c5b4-424c-9848-363e2480d090")
+			(uuid "89b9e356-55e9-4eda-a0d0-c731ef0d372b")
+		)
+		(pin "2"
+			(uuid "db720cb3-cd03-437f-82ed-97af67e4a26e")
+		)
+		(pin "6"
+			(uuid "31580459-aa12-4f7f-a6aa-7979ef323998")
+		)
+		(pin "7"
+			(uuid "a0d84f58-7dfe-4607-a086-6112bbff64ed")
 		)
 		(instances
 			(project "Motor_Board_V4"
 				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc/a0ac34f5-ac56-422c-9b39-d505646240fc"
-					(reference "IC13")
+					(reference "IC7")
 					(unit 1)
 				)
 			)
@@ -40750,7 +40762,7 @@
 	(symbol
 		(lib_name "TPS2552DRVT-1_1")
 		(lib_id "TPS2552DRVT-1:TPS2552DRVT-1")
-		(at 345.44 165.1 0)
+		(at 416.56 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40760,7 +40772,7 @@
 		(dnp no)
 		(uuid "2fa29723-09a8-43ab-97bd-a4213d9c21bc")
 		(property "Reference" "IC18"
-			(at 368.554 176.022 0)
+			(at 439.674 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40770,7 +40782,7 @@
 			)
 		)
 		(property "Value" "TPS2552DRVT-1"
-			(at 360.68 172.974 0)
+			(at 431.8 174.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40780,7 +40792,7 @@
 			)
 		)
 		(property "Footprint" "TPS2552DRVT-1:TPS2552DRVT-1"
-			(at 372.11 260.02 0)
+			(at 443.23 261.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40792,7 +40804,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-			(at 372.11 360.02 0)
+			(at 443.23 361.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40804,7 +40816,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 345.44 165.1 0)
+			(at 416.56 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40815,7 +40827,7 @@
 			)
 		)
 		(property "Height" "0.8"
-			(at 372.11 560.02 0)
+			(at 443.23 561.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40827,7 +40839,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TPS2552DRVT-1"
-			(at 372.11 660.02 0)
+			(at 443.23 661.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40839,7 +40851,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-			(at 372.11 760.02 0)
+			(at 443.23 761.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40851,7 +40863,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 372.11 860.02 0)
+			(at 443.23 861.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40863,7 +40875,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-			(at 372.11 960.02 0)
+			(at 443.23 961.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47397,6 +47409,184 @@
 		)
 	)
 	(symbol
+		(lib_id "CubeSat:TPS2553DRVT")
+		(at 360.68 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54317dcd-f909-4636-a321-8b1f7e653c99")
+		(property "Reference" "IC13"
+			(at 360.68 166.878 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "TPS2553DRVT"
+			(at 360.68 171.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "TPS2552DRVT-1:TPS2552DRVT-1"
+			(at 361.188 154.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tps2553"
+			(at 360.68 151.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.8"
+			(at 387.35 565.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "595-TPS2552DRVT-1"
+			(at 387.35 665.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
+			(at 387.35 765.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 387.35 865.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
+			(at 387.35 965.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 360.68 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 360.68 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8038397f-3052-4617-9791-941e7d90a342")
+		)
+		(pin "3"
+			(uuid "c46e12ec-e499-4baa-885b-7d6c8bd97ce6")
+		)
+		(pin "4"
+			(uuid "67768924-0b9c-4d94-805b-c90d69a92ca1")
+		)
+		(pin "5"
+			(uuid "d6ee3c04-495e-4580-8278-c2be9f306c9b")
+		)
+		(pin "2"
+			(uuid "caa4133c-f096-4f74-9342-0d7d1da6047b")
+		)
+		(pin "6"
+			(uuid "caf23762-459c-4c4c-a778-f609ad83167e")
+		)
+		(pin "7"
+			(uuid "0ebbb80f-59f6-4c7a-9573-7d5595c2e88c")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc/a0ac34f5-ac56-422c-9b39-d505646240fc"
+					(reference "IC13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 119.38 -153.67 180)
 		(unit 1)
@@ -51300,7 +51490,7 @@
 	(symbol
 		(lib_name "TPS2552DRVT-1_2")
 		(lib_id "TPS2552DRVT-1:TPS2552DRVT-1")
-		(at 345.44 201.93 0)
+		(at 415.29 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -51310,7 +51500,7 @@
 		(dnp no)
 		(uuid "67811ad8-d81d-48c5-a3cd-132e523db6ae")
 		(property "Reference" "IC19"
-			(at 368.554 212.852 0)
+			(at 438.404 216.662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51320,7 +51510,7 @@
 			)
 		)
 		(property "Value" "TPS2552DRVT-1"
-			(at 360.68 209.804 0)
+			(at 430.53 213.614 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51330,7 +51520,7 @@
 			)
 		)
 		(property "Footprint" "TPS2552DRVT-1:TPS2552DRVT-1"
-			(at 372.11 296.85 0)
+			(at 441.96 300.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51342,7 +51532,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-			(at 372.11 396.85 0)
+			(at 441.96 400.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51354,7 +51544,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 345.44 201.93 0)
+			(at 415.29 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51365,7 +51555,7 @@
 			)
 		)
 		(property "Height" "0.8"
-			(at 372.11 596.85 0)
+			(at 441.96 600.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51377,7 +51567,7 @@
 			)
 		)
 		(property "Mouser Part Number" "595-TPS2552DRVT-1"
-			(at 372.11 696.85 0)
+			(at 441.96 700.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51389,7 +51579,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-			(at 372.11 796.85 0)
+			(at 441.96 800.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51401,7 +51591,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Texas Instruments"
-			(at 372.11 896.85 0)
+			(at 441.96 900.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51413,7 +51603,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-			(at 372.11 996.85 0)
+			(at 441.96 1000.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
