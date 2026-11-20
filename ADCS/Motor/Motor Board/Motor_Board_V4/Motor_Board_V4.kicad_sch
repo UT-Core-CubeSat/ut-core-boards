@@ -1,0 +1,4314 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b71d0c86-7937-4d06-842a-38a28ba72954")
+	(paper "USLedger")
+	(lib_symbols
+		(symbol "Conn_02x04_Top_Bottom_1"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J_Motor1"
+				(at 1.27 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x04_Top_Bottom"
+				(at 1.27 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CubeSat_Footprints:AMPHENOL_SFW8S-2STME1LF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x04_Top_Bottom_1_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 3.81 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -6.35 0)
+					(length 2.54)
+					(name "SH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -6.35 180)
+					(length 2.54)
+					(name "SH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CubeSat:DRV8311PRRWR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "DRV8311PRRWR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "DRV8311PRRWR:RRW0024-MFG"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/drv8311"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "DRV8311PRRWR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "RRW0024-MFG"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DRV8311PRRWR_0_1"
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 -53.34)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -53.34) (xy 38.1 -53.34)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 38.1 5.08) (xy 5.08 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 38.1 -53.34) (xy 38.1 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin open_collector line
+					(at 0 -50.8 0)
+					(length 5.08)
+					(name "FAULT_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -45.72 0)
+					(length 5.08)
+					(name "CSAREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -25.4 180)
+					(length 5.08)
+					(name "SOC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -22.86 180)
+					(length 5.08)
+					(name "SOB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -20.32 180)
+					(length 5.08)
+					(name "SOA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 43.18 0 180)
+					(length 5.08)
+					(name "CP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "VIN_AVDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "VM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 43.18 -48.26 180)
+					(length 5.08)
+					(name "PGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -7.62 180)
+					(length 5.08)
+					(name "OUTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -10.16 180)
+					(length 5.08)
+					(name "OUTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -12.7 180)
+					(length 5.08)
+					(name "OUTC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -33.02 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -40.64 0)
+					(length 5.08)
+					(name "AD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -38.1 0)
+					(length 5.08)
+					(name "AD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 43.18 -45.72 180)
+					(length 5.08)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 5.08)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 43.18 -35.56 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -33.02 0)
+					(length 5.08)
+					(name "PWM_SYNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -27.94 0)
+					(length 5.08)
+					(name "SCS_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 0 -22.86 0)
+					(length 5.08)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "SDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -25.4 0)
+					(length 5.08)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "SLEEP_N"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 43.18 -50.8 180)
+					(length 5.08)
+					(name "PowerPAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CubeSat:TPS259824LNRGER"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TPS259824LNRGER"
+				(at -12.7 -45.72 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "TPS259824LNRGER:IC_TPS259824LNRGER"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "2.7-V to 24-V, 2.7-mΩ, 15-A eFuse with hot-swap protection, ±1.5% current monitor & adj. fault mgmt."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "TPS259824LNRGER"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Part_Rev" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS259824LNRGER/Texas+Instruments/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Unit" "mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "TPS259824LNRGER_0_0"
+				(rectangle
+					(start -12.7 -43.18)
+					(end 12.7 20.32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 17.78 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 15.24 0)
+					(length 5.08)
+					(name "IN__1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 12.7 0)
+					(length 5.08)
+					(name "IN__2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -33.02 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -35.56 180)
+					(length 5.08)
+					(name "GND__1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -20.32 180)
+					(length 5.08)
+					(name "ITIMER"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -12.7 180)
+					(length 5.08)
+					(name "ILIM"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "IMON"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -27.94 180)
+					(length 5.08)
+					(name "RETRY_DLY"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -25.4 180)
+					(length 5.08)
+					(name "NRETRY"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "LDSTRT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(name "PG"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -38.1 180)
+					(length 5.08)
+					(name "GND__2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -15.24 180)
+					(length 5.08)
+					(name "DVDT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 10.16 0)
+					(length 5.08)
+					(name "IN__3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 17.78 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 15.24 180)
+					(length 5.08)
+					(name "OUT__1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "OUT__2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "OUT__3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "OUT__4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "OUT__5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "OUT__6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "OUT__7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "IN__4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -40.64 180)
+					(length 5.08)
+					(name "GND__3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 92.71 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e305e30-7401-4c04-9dbd-e4784ec2bfd2")
+	)
+	(junction
+		(at 276.86 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26217d4b-1d38-47d1-b6fe-62737693e59b")
+	)
+	(junction
+		(at 276.86 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31ca47a0-fc1b-498f-81f0-e5b5c91c7f61")
+	)
+	(junction
+		(at 276.86 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "717f39c2-9ac5-426e-bb67-9c2dda30d742")
+	)
+	(junction
+		(at 276.86 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80c28d5e-2efb-4df3-b5ba-e740c78ff86c")
+	)
+	(junction
+		(at 276.86 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd194bc3-4e08-4ab0-8961-97c68142f4d6")
+	)
+	(junction
+		(at 398.78 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9a688e1-1f79-4990-84a9-767bb08e0a46")
+	)
+	(junction
+		(at 276.86 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f0cd696a-e68e-4870-80b6-7e520cb118b3")
+	)
+	(junction
+		(at 300.99 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f75cfbdf-dae3-484f-9af8-350b1d1a6349")
+	)
+	(junction
+		(at 196.85 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdbf68fd-3731-4d15-9460-1b102772fda4")
+	)
+	(wire
+		(pts
+			(xy 273.05 41.91) (xy 276.86 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c913aa0-eee9-4064-afd6-13838342bbe1")
+	)
+	(wire
+		(pts
+			(xy 273.05 44.45) (xy 276.86 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f52b3f0-080c-44a6-8833-d1e166438f37")
+	)
+	(wire
+		(pts
+			(xy 273.05 39.37) (xy 276.86 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24af18b9-4cba-4727-835e-bda7146797cf")
+	)
+	(wire
+		(pts
+			(xy 276.86 31.75) (xy 276.86 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34ebffbe-02d4-4664-b084-5f5f46475828")
+	)
+	(wire
+		(pts
+			(xy 391.16 121.92) (xy 398.78 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35ad70f9-2d6a-46ff-bffc-a28de8acdc92")
+	)
+	(wire
+		(pts
+			(xy 276.86 34.29) (xy 276.86 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40ed46ec-0075-462e-ba2a-c8451529bfb9")
+	)
+	(wire
+		(pts
+			(xy 273.05 31.75) (xy 276.86 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "420e5423-19ce-45bd-a9b2-7cc47481734c")
+	)
+	(wire
+		(pts
+			(xy 276.86 36.83) (xy 276.86 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49b7e483-f77c-4393-b61f-04a43065e653")
+	)
+	(wire
+		(pts
+			(xy 276.86 46.99) (xy 273.05 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51250956-0daf-495c-a01a-d842df73fc3a")
+	)
+	(wire
+		(pts
+			(xy 273.05 29.21) (xy 276.86 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bbab835-8596-465b-8648-c7a5af92cbf7")
+	)
+	(wire
+		(pts
+			(xy 273.05 36.83) (xy 276.86 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e958042-b0da-4078-a110-475c70012875")
+	)
+	(wire
+		(pts
+			(xy 189.23 128.27) (xy 196.85 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84127794-49d9-4d06-b796-b55b15886c5f")
+	)
+	(wire
+		(pts
+			(xy 276.86 44.45) (xy 276.86 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85c1a225-1368-4650-8850-970c64699ab2")
+	)
+	(wire
+		(pts
+			(xy 276.86 41.91) (xy 276.86 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95fc9644-3162-45c3-a107-e9bb375f75a1")
+	)
+	(wire
+		(pts
+			(xy 276.86 39.37) (xy 276.86 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b393f5b4-a31c-44a6-b252-12a6dd3da755")
+	)
+	(wire
+		(pts
+			(xy 273.05 34.29) (xy 276.86 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb452bdf-0ba9-4c2b-b5ae-2f3c29c9d01a")
+	)
+	(wire
+		(pts
+			(xy 293.37 121.92) (xy 300.99 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c672403b-059e-4b21-a6a8-f448e5878f1c")
+	)
+	(wire
+		(pts
+			(xy 276.86 29.21) (xy 276.86 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d54d0483-9481-48d7-953c-02f081168075")
+	)
+	(wire
+		(pts
+			(xy 85.09 128.27) (xy 92.71 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eee9c380-e7da-42fd-8ffe-fba2253f466f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 196.85 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c5722b2-c507-4627-9aaa-055b10858472")
+		(property "Reference" "#PWR03"
+			(at 196.85 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 196.85 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd4face1-d5bf-4e52-9569-0e032aae12dc")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Conn_02x04_Top_Bottom_1")
+		(lib_id "Connector_Generic:Conn_02x04_Top_Bottom")
+		(at 87.63 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "37f3601d-7cd7-4f7b-ac9d-a6984afd3d16")
+		(property "Reference" "J_Motor1"
+			(at 88.9 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x04_Top_Bottom"
+			(at 88.9 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CubeSat_Footprints:AMPHENOL_SFW8S-2STME1LF"
+			(at 87.63 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 87.63 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "c38fbd64-03e5-46b5-b1b6-33105e8b4751")
+		)
+		(pin "2"
+			(uuid "18f7a209-48e7-4316-acfc-7f2421f3cac0")
+		)
+		(pin "3"
+			(uuid "f4029a5b-7480-421a-8bd5-1042496aec72")
+		)
+		(pin "1"
+			(uuid "47308177-4d86-4126-a1cf-bd78d65c0c49")
+		)
+		(pin "4"
+			(uuid "6677dd84-7ce8-4d69-ac72-68d8b0069e01")
+		)
+		(pin "5"
+			(uuid "0cdea1bc-3497-4353-8d1f-70b26f57a12a")
+		)
+		(pin "6"
+			(uuid "35582759-6509-483f-9108-f1aad3fb416a")
+		)
+		(pin "7"
+			(uuid "91cfb073-a9ac-4735-97d8-9d96dd132ba1")
+		)
+		(pin "SH2"
+			(uuid "1085d31e-3809-4bf0-b698-33e580cc5a96")
+		)
+		(pin "SH1"
+			(uuid "bdb1a237-b5ad-4683-8d35-4957eb95277b")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "J_Motor1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Conn_02x04_Top_Bottom_1")
+		(lib_id "Connector_Generic:Conn_02x04_Top_Bottom")
+		(at 191.77 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "55cad9ee-a488-433a-a471-e48ff4452b75")
+		(property "Reference" "J_Motor2"
+			(at 193.04 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x04_Top_Bottom"
+			(at 193.04 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CubeSat_Footprints:AMPHENOL_SFW8S-2STME1LF"
+			(at 191.77 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 191.77 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "2c3c8b7a-89e4-4ca5-b644-5ef664145fd9")
+		)
+		(pin "2"
+			(uuid "ad946e95-43c9-470d-8303-f53bf745fb7f")
+		)
+		(pin "3"
+			(uuid "b70dbdcd-baf3-48cd-82cf-d645fc13b93b")
+		)
+		(pin "1"
+			(uuid "f976d9c1-fcf1-44b1-820c-c966eaa39560")
+		)
+		(pin "4"
+			(uuid "2151a4af-6228-473f-bca4-4fdcb0fea557")
+		)
+		(pin "5"
+			(uuid "06246a1e-b07f-4044-ab0a-05919f249862")
+		)
+		(pin "6"
+			(uuid "952b0948-8eb8-496f-99ff-634a4f498dde")
+		)
+		(pin "7"
+			(uuid "5eea9cfa-b493-48ff-a83c-c0be5f92afc0")
+		)
+		(pin "SH2"
+			(uuid "8625c805-14f0-4cab-a7fb-f7b8adaf077f")
+		)
+		(pin "SH1"
+			(uuid "69390f2c-72e9-471f-8a99-ad67d4593c25")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "J_Motor2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:DRV8311PRRWR")
+		(at 134.62 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6256a4e1-a426-4801-a7c5-e64f5639a91a")
+		(property "Reference" "U6"
+			(at 156.21 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "DRV8311PRRWR"
+			(at 156.21 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "DRV8311PRRWR:RRW0024-MFG"
+			(at 134.62 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/drv8311"
+			(at 134.62 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "05420547-4f7f-48b7-8846-596c937724ec")
+		)
+		(pin "7"
+			(uuid "3c0a3d7d-a75d-40f7-93b8-b5c6133f8bd9")
+		)
+		(pin "1"
+			(uuid "988c6575-564b-4cec-95eb-0a1e515defc8")
+		)
+		(pin "3"
+			(uuid "cba5b19b-1efb-4f6a-8fe7-17f22707e6df")
+		)
+		(pin "4"
+			(uuid "65da3908-cd63-4560-aeb4-ea842ae46136")
+		)
+		(pin "2"
+			(uuid "6b1f4df7-25f5-4352-9854-647a7163b8d7")
+		)
+		(pin "6"
+			(uuid "ada4482b-8e0d-47f7-92bc-efc5e272378f")
+		)
+		(pin "21"
+			(uuid "4a96aa94-1a9c-454e-8f9c-95c89fb70c1d")
+		)
+		(pin "9"
+			(uuid "a9d95284-16c6-4192-8605-7264bc615c1c")
+		)
+		(pin "22"
+			(uuid "2239084a-c5ff-4d4c-9037-423e8aafde94")
+		)
+		(pin "14"
+			(uuid "91db1e36-9b5b-4c75-ab2b-9c6f79a2e924")
+		)
+		(pin "10"
+			(uuid "6c308b62-0e51-4bea-be40-a355252c52b0")
+		)
+		(pin "18"
+			(uuid "d0248591-a78f-4fea-85b4-9260ce388e41")
+		)
+		(pin "8"
+			(uuid "b822fef2-2602-4213-8354-5c2ba383c685")
+		)
+		(pin "11"
+			(uuid "37936f7a-bc95-4e3e-bf43-e1a83653aa0a")
+		)
+		(pin "13"
+			(uuid "a4fd9261-23da-48be-b647-c3ec1da682f6")
+		)
+		(pin "16"
+			(uuid "e171e17f-557b-49f7-8609-77d23437a47a")
+		)
+		(pin "20"
+			(uuid "529d8fda-b543-48bd-896e-f9f7b2260633")
+		)
+		(pin "15"
+			(uuid "ba1ecee6-12be-472e-9ebb-3ceb027fcd68")
+		)
+		(pin "19"
+			(uuid "7fac0199-21ec-4c50-a586-1093cf59ccfd")
+		)
+		(pin "23"
+			(uuid "395d1ab8-bb51-44e3-8d12-e268c7dae114")
+		)
+		(pin "12"
+			(uuid "4ec8bf3f-f33d-4b10-90a6-615527a6f0e5")
+		)
+		(pin "24"
+			(uuid "21050049-8d8f-4eb8-a436-3c55b9025f3c")
+		)
+		(pin "25"
+			(uuid "3749c956-8bab-4c2f-b568-374cf1f0d5ae")
+		)
+		(pin "17"
+			(uuid "e78a3559-4acb-4a1b-8b8d-e770696270ce")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Conn_02x04_Top_Bottom_1")
+		(lib_id "Connector_Generic:Conn_02x04_Top_Bottom")
+		(at 295.91 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9045eabd-dffb-4fcf-badb-f94ecfaed30d")
+		(property "Reference" "J_Motor3"
+			(at 297.18 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x04_Top_Bottom"
+			(at 297.18 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CubeSat_Footprints:AMPHENOL_SFW8S-2STME1LF"
+			(at 295.91 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 295.91 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "4bd7d316-9883-41f6-9d9f-eab12ffee024")
+		)
+		(pin "2"
+			(uuid "77c79b87-8c0d-42db-a023-67911b73a0dc")
+		)
+		(pin "3"
+			(uuid "6080dfd6-ac05-4626-b2e4-e219ddf47feb")
+		)
+		(pin "1"
+			(uuid "45af1678-182c-4cf4-8fd2-7a3cba2f6aa4")
+		)
+		(pin "4"
+			(uuid "9c35cfb1-4e0b-40d9-ac96-be3a33d2f44c")
+		)
+		(pin "5"
+			(uuid "2c4e734d-dbe7-419c-8898-d5d031b64a52")
+		)
+		(pin "6"
+			(uuid "307a651a-2377-4740-94b3-976d0d1e6d3e")
+		)
+		(pin "7"
+			(uuid "3f9d83ce-8a74-4597-bc34-b3a2b6f25aa0")
+		)
+		(pin "SH2"
+			(uuid "5a939911-dda1-4e8c-9105-ee630a9062f2")
+		)
+		(pin "SH1"
+			(uuid "03d8cb68-a8bb-48cd-936c-dcb908dec90d")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "J_Motor3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 398.78 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e0f63fe-47c5-429e-979c-a8423cf80eb8")
+		(property "Reference" "#PWR01"
+			(at 398.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 398.78 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 398.78 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 398.78 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 398.78 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "679e0204-4987-4e85-bd23-af5265b8effe")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:DRV8311PRRWR")
+		(at 233.68 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fbb859c-e49e-4579-9b8f-07aba4f1685e")
+		(property "Reference" "U7"
+			(at 255.27 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "DRV8311PRRWR"
+			(at 255.27 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "DRV8311PRRWR:RRW0024-MFG"
+			(at 233.68 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/drv8311"
+			(at 233.68 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "e8e0a8e3-6b2a-4e85-9bce-8e315c6c432a")
+		)
+		(pin "7"
+			(uuid "f9431a66-fdaa-4da5-8404-e833ad5f6399")
+		)
+		(pin "1"
+			(uuid "fb8a3f29-79db-43d1-baa8-19606ef6515b")
+		)
+		(pin "3"
+			(uuid "08f54c68-24df-4ad5-a8c6-e3aa6cc15958")
+		)
+		(pin "4"
+			(uuid "2e891026-cf58-4728-93f9-8edb41a9ea52")
+		)
+		(pin "2"
+			(uuid "ae5b7422-7b47-4431-8f65-24d3f2c36af8")
+		)
+		(pin "6"
+			(uuid "1c056165-72f4-438f-b06c-1fc7a0ca5872")
+		)
+		(pin "21"
+			(uuid "211152ff-06d7-4c2b-9bd4-f11b43d5bc1d")
+		)
+		(pin "9"
+			(uuid "533b41d7-adcf-4682-bb72-df6a36b0f97b")
+		)
+		(pin "22"
+			(uuid "ff2ae825-5033-437f-b878-2012a48d74c6")
+		)
+		(pin "14"
+			(uuid "f19cd869-e343-4def-9716-3152b6b93325")
+		)
+		(pin "10"
+			(uuid "0d76e9b0-06a9-40d4-bcb7-c79dccf0840f")
+		)
+		(pin "18"
+			(uuid "39f0b88b-8127-4940-8ddc-9145713f0097")
+		)
+		(pin "8"
+			(uuid "19159bc1-decf-48a9-9cf2-8f826902a137")
+		)
+		(pin "11"
+			(uuid "e3d7d37a-204a-4383-8ae7-507a7d77b295")
+		)
+		(pin "13"
+			(uuid "b5720b66-4faf-4a87-9915-f91d046741fc")
+		)
+		(pin "16"
+			(uuid "7d8a232b-1749-42d6-94bf-b89ce8846c33")
+		)
+		(pin "20"
+			(uuid "4cd7c736-d5fd-4b92-9a67-49080c17da8d")
+		)
+		(pin "15"
+			(uuid "dc6e6c39-8dd8-47f6-a595-1bbb502fa0f7")
+		)
+		(pin "19"
+			(uuid "f13c6772-c653-497e-9617-d3244663f7b6")
+		)
+		(pin "23"
+			(uuid "00b22c18-9768-4231-9ffe-350a07dcbf05")
+		)
+		(pin "12"
+			(uuid "1147bf17-688a-4cc0-a9b4-27f5ec6ebf01")
+		)
+		(pin "24"
+			(uuid "258740b5-dc26-4d5a-a3ad-e89a24fdbba7")
+		)
+		(pin "25"
+			(uuid "6e4834b6-c6e1-441e-b6b5-8148d9f77ef0")
+		)
+		(pin "17"
+			(uuid "c585447e-81c2-46f1-ada8-aee6e3399b9f")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:DRV8311PRRWR")
+		(at 334.01 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b78c8c12-4e02-4ac7-883c-f2aa16ded153")
+		(property "Reference" "U8"
+			(at 355.6 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "DRV8311PRRWR"
+			(at 355.6 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "DRV8311PRRWR:RRW0024-MFG"
+			(at 334.01 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/drv8311"
+			(at 334.01 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 334.01 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "bbf39a6a-42be-4328-8d11-b8ce80c7676d")
+		)
+		(pin "7"
+			(uuid "58f4f2e7-4ffe-4bd3-86cd-c3784df2cd35")
+		)
+		(pin "1"
+			(uuid "1672e169-7b4d-4283-a6df-b70827194d2f")
+		)
+		(pin "3"
+			(uuid "bcc2a992-f594-4c49-96d3-6344ba3305c6")
+		)
+		(pin "4"
+			(uuid "03442d41-df7f-493b-9813-b8478df1d0a8")
+		)
+		(pin "2"
+			(uuid "fe1a50c6-bd65-430d-ae93-8efe57866f01")
+		)
+		(pin "6"
+			(uuid "a76e57f4-ab0b-4e5b-aa2e-7a8ba6af8d44")
+		)
+		(pin "21"
+			(uuid "721263ee-a8a1-48d3-bf6c-e526b6860159")
+		)
+		(pin "9"
+			(uuid "1dbe4c5d-39b8-456e-82e5-b8ede4691f2f")
+		)
+		(pin "22"
+			(uuid "9b1ae84b-8bc9-4816-ab58-91ddfd27c316")
+		)
+		(pin "14"
+			(uuid "f381540e-93af-4aa4-80a6-d3bb32db6216")
+		)
+		(pin "10"
+			(uuid "9bf4bf87-8ab6-4e6e-b5dc-662e74716be4")
+		)
+		(pin "18"
+			(uuid "ebf43fa9-12a7-4d3a-aa28-27826b276d8e")
+		)
+		(pin "8"
+			(uuid "aa8c3954-5241-4fa7-82d4-2e0fc5fc340d")
+		)
+		(pin "11"
+			(uuid "b282ee9d-3c99-43e7-aebc-63f86801669e")
+		)
+		(pin "13"
+			(uuid "e04b38a7-6deb-44fa-b47c-f3ce54d085a2")
+		)
+		(pin "16"
+			(uuid "c31d9e14-dfce-426d-9183-500633fa8972")
+		)
+		(pin "20"
+			(uuid "f70cfe28-6271-4105-809e-6c3566d30553")
+		)
+		(pin "15"
+			(uuid "94a21d6b-ea36-4476-90b9-dff62e8451f5")
+		)
+		(pin "19"
+			(uuid "9e6e5011-0206-4c1b-baec-b5d89b8d968d")
+		)
+		(pin "23"
+			(uuid "1b9f7a07-a8bc-4b39-9bda-df6c67758f4e")
+		)
+		(pin "12"
+			(uuid "13090409-fcbe-4289-a122-97617fb42909")
+		)
+		(pin "24"
+			(uuid "19b3849e-82af-41d7-9b58-7908c265e17d")
+		)
+		(pin "25"
+			(uuid "325f74f0-e593-446c-8211-6798ba69d042")
+		)
+		(pin "17"
+			(uuid "46a00051-1e22-4f50-ae3d-73b0b1c8bc1d")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:DRV8311PRRWR")
+		(at 31.75 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c43174ad-e596-4a55-83b7-951396e1ea89")
+		(property "Reference" "U5"
+			(at 53.34 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "DRV8311PRRWR"
+			(at 53.34 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "DRV8311PRRWR:RRW0024-MFG"
+			(at 31.75 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/drv8311"
+			(at 31.75 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 31.75 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "41b1cb3f-4391-406c-8d6e-fa983f99cc1a")
+		)
+		(pin "7"
+			(uuid "a52a5750-fcf8-4b63-87e2-593826167684")
+		)
+		(pin "1"
+			(uuid "4934a267-0074-49fc-90a6-5162ada8d501")
+		)
+		(pin "3"
+			(uuid "76c3b7da-725b-4cc1-a7a8-f7cef0cb3bed")
+		)
+		(pin "4"
+			(uuid "6de8b003-8a58-4e8c-b576-4577f9232d15")
+		)
+		(pin "2"
+			(uuid "79f39763-b4d2-46fe-8f0b-dfe6bc897f37")
+		)
+		(pin "6"
+			(uuid "261a8a1c-26a7-439f-ad99-e67543eb597c")
+		)
+		(pin "21"
+			(uuid "ae14f9bd-3ad7-4281-94e2-f70f67505398")
+		)
+		(pin "9"
+			(uuid "61b4eeb4-077b-464d-b98c-5f29806d65b1")
+		)
+		(pin "22"
+			(uuid "b0941940-e6fa-4027-82d4-20db7e3eb674")
+		)
+		(pin "14"
+			(uuid "0c9a36af-76d3-458b-9660-29a34b42acdb")
+		)
+		(pin "10"
+			(uuid "97e37062-09e4-4123-bda5-55c2bdd92ae6")
+		)
+		(pin "18"
+			(uuid "31999269-d641-4ccd-9c84-6e4d13619fc1")
+		)
+		(pin "8"
+			(uuid "8e68ddf7-1bd4-432d-88fd-759e63853205")
+		)
+		(pin "11"
+			(uuid "de506a93-18a5-4d02-b93e-ebdd14a48f4c")
+		)
+		(pin "13"
+			(uuid "b90e7f5c-25a6-482a-af68-52c99cb1fc88")
+		)
+		(pin "16"
+			(uuid "1b067ba8-11a2-4183-94cb-691959e7a7df")
+		)
+		(pin "20"
+			(uuid "a9f5f1ca-c17c-4b14-8f63-758089f87bd3")
+		)
+		(pin "15"
+			(uuid "136c4272-df5a-44e4-bd13-2f1a35bcc41a")
+		)
+		(pin "19"
+			(uuid "ebea9c80-54a0-4b0d-907d-e3919dea107d")
+		)
+		(pin "23"
+			(uuid "0cf90be3-f4b4-4084-a289-0da12fab997b")
+		)
+		(pin "12"
+			(uuid "0be3611a-7cda-4eb8-a74e-5d8a8493ddbe")
+		)
+		(pin "24"
+			(uuid "1e4e9d8e-454b-488e-9034-7ce6b597fe9f")
+		)
+		(pin "25"
+			(uuid "5641d323-52a7-4ba0-beaf-dc8ed8a4e92c")
+		)
+		(pin "17"
+			(uuid "aebd6767-930b-4cee-a553-0bf2d5c50d33")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:TPS259824LNRGER")
+		(at 154.94 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb69ebee-0df9-4851-8644-42b90f614708")
+		(property "Reference" "U2"
+			(at 154.94 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS259824LNRGER"
+			(at 154.94 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TPS259824LNRGER:IC_TPS259824LNRGER"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "2.7-V to 24-V, 2.7-mΩ, 15-A eFuse with hot-swap protection, ±1.5% current monitor & adj. fault mgmt."
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1 mm"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TPS259824LNRGER"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Part_Rev" "C"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS259824LNRGER/Texas+Instruments/view-part/"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Unit" "mm"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "18"
+			(uuid "1f27a34e-41b2-4f28-92c2-f771c7ad9f9d")
+		)
+		(pin "21"
+			(uuid "7eb869cb-890f-4484-8a03-12c67daa0dac")
+		)
+		(pin "10"
+			(uuid "6ce1c768-10dd-4746-ac54-e69f69490671")
+		)
+		(pin "4"
+			(uuid "64eabe77-a958-4371-8e83-6075f5f6d8b0")
+		)
+		(pin "8"
+			(uuid "5c9d903c-556f-46fe-ac6e-c52172294484")
+		)
+		(pin "1"
+			(uuid "4a7e5853-978e-417f-a8cd-0c36911bd982")
+		)
+		(pin "16"
+			(uuid "a68661c4-b360-492f-a51b-5b9ae8e7f6df")
+		)
+		(pin "15"
+			(uuid "96694c75-612e-44fa-8985-98c928c4007b")
+		)
+		(pin "23"
+			(uuid "8e6270b6-f6fe-48b4-98e6-4ccb14e1bd68")
+		)
+		(pin "3"
+			(uuid "9eae44a6-884a-411d-b43d-656a397b0166")
+		)
+		(pin "2"
+			(uuid "5fe1ab92-8d39-4717-9b55-0d7dbb55d47c")
+		)
+		(pin "7"
+			(uuid "c97b17f6-1408-45c8-94e5-6a38c4620705")
+		)
+		(pin "17"
+			(uuid "c554994b-5f52-4dec-b3f3-5f2cf751747a")
+		)
+		(pin "20"
+			(uuid "b317688a-fe90-4fc1-bf0d-c39eb13fc0c7")
+		)
+		(pin "14"
+			(uuid "799f48c5-4cad-4acf-933a-b6152bac1fad")
+		)
+		(pin "25"
+			(uuid "c968890f-e0ee-410c-83c5-935a2c07b4e9")
+		)
+		(pin "9"
+			(uuid "f30bb8f5-9eee-46bc-aa5e-9c1f5f94e6df")
+		)
+		(pin "11"
+			(uuid "add18379-0cd8-45bd-9c0e-219a9e7be5a5")
+		)
+		(pin "12"
+			(uuid "83b6556e-7c11-43ab-8117-8ea94cda8900")
+		)
+		(pin "6"
+			(uuid "ea9e23f0-a1ee-4a53-90db-b00ee9e826f4")
+		)
+		(pin "13"
+			(uuid "a0b55361-9027-4f11-b720-34438ed05ab5")
+		)
+		(pin "5"
+			(uuid "9d5a1761-7e95-4654-a71e-d3282739b82f")
+		)
+		(pin "19"
+			(uuid "08504126-de39-4087-8d23-439134d97f36")
+		)
+		(pin "22"
+			(uuid "1d4a4927-4fb5-42af-9335-4b3b8151be76")
+		)
+		(pin "24"
+			(uuid "8d12a2e0-4759-49e5-8230-28835b4fa640")
+		)
+		(pin "26"
+			(uuid "cef6461a-9969-4d84-ab1e-769660c60fd0")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 300.99 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d4af1a10-518b-46cd-94c4-5aa77fb061bc")
+		(property "Reference" "#PWR02"
+			(at 300.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 300.99 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 300.99 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 300.99 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1de4d373-d174-4e44-92eb-28a47c37f836")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:TPS259824LNRGER")
+		(at 255.27 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d637c8a3-55da-4121-aa81-2ab3be06d422")
+		(property "Reference" "U3"
+			(at 255.27 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS259824LNRGER"
+			(at 255.27 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TPS259824LNRGER:IC_TPS259824LNRGER"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "2.7-V to 24-V, 2.7-mΩ, 15-A eFuse with hot-swap protection, ±1.5% current monitor & adj. fault mgmt."
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1 mm"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TPS259824LNRGER"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Part_Rev" "C"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS259824LNRGER/Texas+Instruments/view-part/"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Unit" "mm"
+			(at 255.27 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "14"
+			(uuid "10ce0556-2ddb-4603-8aa7-36ad47fd3fdd")
+		)
+		(pin "16"
+			(uuid "da68882b-34b2-443c-b001-f5b0dda7e9db")
+		)
+		(pin "17"
+			(uuid "cba31842-6c72-491d-9892-c8f8646e7688")
+		)
+		(pin "23"
+			(uuid "9c953895-e0b9-4d87-8d15-b6fd1f331e18")
+		)
+		(pin "24"
+			(uuid "2856a3b9-6f07-4bb0-ad67-f6e9465872bd")
+		)
+		(pin "15"
+			(uuid "ee102b90-bec4-4bf2-93a6-cf055101ceda")
+		)
+		(pin "18"
+			(uuid "7dbf1bd8-d8d2-438b-9492-9744ddea2f64")
+		)
+		(pin "19"
+			(uuid "ee91826b-8401-44f9-91a2-f9ad916fec69")
+		)
+		(pin "20"
+			(uuid "9c0b7c0e-4632-4533-bd70-93c8ea8ae605")
+		)
+		(pin "21"
+			(uuid "649525be-b6c6-4cba-b232-a19478335672")
+		)
+		(pin "22"
+			(uuid "b060bfe4-a170-4e83-b7c3-8bce2f31aea5")
+		)
+		(pin "3"
+			(uuid "5e39ef0c-960e-493e-80ed-aa93f6b6494a")
+		)
+		(pin "5"
+			(uuid "6216f224-8bab-4b15-b889-34a219630407")
+		)
+		(pin "1"
+			(uuid "05564747-14a5-4e0d-b359-d1ec986fdebf")
+		)
+		(pin "4"
+			(uuid "7c497c4f-d15e-4f3c-914b-7d7a89530079")
+		)
+		(pin "6"
+			(uuid "356a9dd3-4df2-4a95-a73c-3a9180ea8f6e")
+		)
+		(pin "2"
+			(uuid "80fca59b-60f3-4f09-acf1-5d1613238f71")
+		)
+		(pin "9"
+			(uuid "2ee952d2-5fc7-4353-b9f4-09dfc83751d8")
+		)
+		(pin "7"
+			(uuid "cbd56371-86da-4159-9254-a2ec2f370954")
+		)
+		(pin "8"
+			(uuid "9aa8e8bf-1b7d-407b-a6f9-82153f406c2e")
+		)
+		(pin "10"
+			(uuid "e377f2a0-6825-4d2d-88b5-3807587ebe63")
+		)
+		(pin "11"
+			(uuid "19c9aed2-afc5-49bb-83c5-46657d7d1150")
+		)
+		(pin "12"
+			(uuid "ea93f27d-99f6-4153-9987-72f8017937e3")
+		)
+		(pin "13"
+			(uuid "8287d712-9676-4949-b971-0a1427e0f9fd")
+		)
+		(pin "26"
+			(uuid "c147639b-33b7-4c27-b2cf-08320c41e43d")
+		)
+		(pin "25"
+			(uuid "7cca99fd-b32a-4a56-a3d6-6fabc3b115a7")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 92.71 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc619779-9002-4ded-a575-8cc0761cdc8b")
+		(property "Reference" "#PWR04"
+			(at 92.71 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 92.71 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c3a9359-fcf2-4690-998a-38e012710d11")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Conn_02x04_Top_Bottom_1")
+		(lib_id "Connector_Generic:Conn_02x04_Top_Bottom")
+		(at 393.7 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e53c3dd3-174d-4517-813b-e9c0c4c62073")
+		(property "Reference" "J_Motor4"
+			(at 394.97 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x04_Top_Bottom"
+			(at 394.97 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CubeSat_Footprints:AMPHENOL_SFW8S-2STME1LF"
+			(at 393.7 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 393.7 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x04, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 393.7 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "d52dbd44-f54b-48ad-848f-d617f3947d84")
+		)
+		(pin "2"
+			(uuid "66f4e109-e040-484a-b4da-18f3e9a864cd")
+		)
+		(pin "3"
+			(uuid "da857a53-cf1c-4455-ba8d-18fc537ce9c5")
+		)
+		(pin "1"
+			(uuid "483f3185-1be7-45ba-b81b-0eb53ed6041b")
+		)
+		(pin "4"
+			(uuid "3b7bfed1-1e02-4694-adf2-d1c432dd4cdc")
+		)
+		(pin "5"
+			(uuid "c6155507-a095-427f-bfa0-385e9b96ac3e")
+		)
+		(pin "6"
+			(uuid "350e1eb6-4e10-4187-9fa2-6907801f0e74")
+		)
+		(pin "7"
+			(uuid "0c597e12-b0ee-4416-914d-2f16b7d0feb1")
+		)
+		(pin "SH2"
+			(uuid "7924776b-7764-4332-98c4-ca752d024822")
+		)
+		(pin "SH1"
+			(uuid "a1127232-94a7-4179-9835-afacb1bba7aa")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "J_Motor4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:TPS259824LNRGER")
+		(at 53.34 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e966eacf-f568-4c03-8781-360baf0a5456")
+		(property "Reference" "U1"
+			(at 53.34 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS259824LNRGER"
+			(at 53.34 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TPS259824LNRGER:IC_TPS259824LNRGER"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "2.7-V to 24-V, 2.7-mΩ, 15-A eFuse with hot-swap protection, ±1.5% current monitor & adj. fault mgmt."
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1 mm"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TPS259824LNRGER"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Part_Rev" "C"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS259824LNRGER/Texas+Instruments/view-part/"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Unit" "mm"
+			(at 53.34 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "22"
+			(uuid "0b9ddd77-3e54-45c8-af9e-22d80be0328b")
+		)
+		(pin "24"
+			(uuid "57792f55-7840-4ac7-b53a-24a74a2ec0dc")
+		)
+		(pin "16"
+			(uuid "db117e60-c53e-4ecb-b746-1dc432d0423b")
+		)
+		(pin "21"
+			(uuid "00578456-8875-45de-ae1b-aa39bfe8a75a")
+		)
+		(pin "11"
+			(uuid "4c5326f7-8e30-477e-9584-a0ab7888b682")
+		)
+		(pin "2"
+			(uuid "ad20d6a7-9842-4595-87ac-789c392861ba")
+		)
+		(pin "13"
+			(uuid "1291709b-9a00-47aa-8102-e2dfae61e763")
+		)
+		(pin "5"
+			(uuid "2291be6d-a3ba-4245-89b0-ca4bd47624f2")
+		)
+		(pin "6"
+			(uuid "e4ff91f8-534c-4c83-bca3-4c246533cac0")
+		)
+		(pin "9"
+			(uuid "6209320a-0b3d-4fc2-a953-a6119ece914f")
+		)
+		(pin "1"
+			(uuid "284f21e2-bb67-4c54-9fcb-7604ea9599d5")
+		)
+		(pin "10"
+			(uuid "ab3a040b-03ec-4335-8611-0f54b15d06ba")
+		)
+		(pin "14"
+			(uuid "0e094b3b-48de-4d02-8202-0e365f2d63d9")
+		)
+		(pin "17"
+			(uuid "4e6a9442-7687-41a1-9077-27319d92d11b")
+		)
+		(pin "18"
+			(uuid "c5cdf08b-8a09-484e-b432-9771c638776e")
+		)
+		(pin "15"
+			(uuid "9bb00787-4298-4a93-bab3-e330a9a26078")
+		)
+		(pin "19"
+			(uuid "a7d1eaa9-efe9-4214-86de-8e84f77b0de4")
+		)
+		(pin "8"
+			(uuid "5070e364-549c-484c-8ac7-f6f99a5be7d4")
+		)
+		(pin "4"
+			(uuid "b9055a64-53df-452c-a563-cd7f7d4f9879")
+		)
+		(pin "12"
+			(uuid "1761aa2e-b880-4782-8bad-ff0c626310ef")
+		)
+		(pin "20"
+			(uuid "240616c0-249c-4e48-9f8c-a047c3c5dead")
+		)
+		(pin "7"
+			(uuid "e947b0d1-bc6d-4c59-b0ce-bc488cb06458")
+		)
+		(pin "3"
+			(uuid "47af170c-c971-43a6-af07-a90b92ea8e36")
+		)
+		(pin "23"
+			(uuid "506bde2a-e38d-4de5-80d6-2f5de223a080")
+		)
+		(pin "25"
+			(uuid "3edc1c8c-7ba5-4dd1-b6f4-3877c33c5403")
+		)
+		(pin "26"
+			(uuid "020b702b-abb7-496e-9761-aa1d4d97dcec")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CubeSat:TPS259824LNRGER")
+		(at 354.33 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eaea0dce-d706-48d7-b9f1-a482ee666ff1")
+		(property "Reference" "U4"
+			(at 354.33 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS259824LNRGER"
+			(at 354.33 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TPS259824LNRGER:IC_TPS259824LNRGER"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "2.7-V to 24-V, 2.7-mΩ, 15-A eFuse with hot-swap protection, ±1.5% current monitor & adj. fault mgmt."
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2ftps25982"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1 mm"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "TPS259824LNRGER"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Part_Rev" "C"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/TPS259824LNRGER/Texas+Instruments/view-part/"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Unit" "mm"
+			(at 354.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "24"
+			(uuid "afa375a0-6be7-46a3-9355-02bd332516b1")
+		)
+		(pin "9"
+			(uuid "b5e92ac8-ec68-4f36-8d6f-638858598a15")
+		)
+		(pin "2"
+			(uuid "c796f024-ce2b-41b8-b312-85716ee7279a")
+		)
+		(pin "5"
+			(uuid "951407eb-367c-45f4-8168-62541c741667")
+		)
+		(pin "11"
+			(uuid "88ddecbf-38a4-43b7-b7d4-2a8d52fdc42f")
+		)
+		(pin "18"
+			(uuid "381fa41f-2801-4956-b211-0e091cfae1fe")
+		)
+		(pin "19"
+			(uuid "1f30da07-bbad-4103-9baa-5730b65833d6")
+		)
+		(pin "8"
+			(uuid "64436065-b01e-4798-a3da-4e8e987b7d09")
+		)
+		(pin "12"
+			(uuid "5940b96d-51c7-4096-a772-a6ec473f96a6")
+		)
+		(pin "14"
+			(uuid "0b6a067d-0b5d-48df-b8a3-1c6fccf216ca")
+		)
+		(pin "20"
+			(uuid "ee6322ad-e8d2-4ccf-8127-0d0d7bd5874a")
+		)
+		(pin "15"
+			(uuid "8001dcf4-e978-4bb8-9ce8-7451593a45bc")
+		)
+		(pin "13"
+			(uuid "c7c21974-14e9-4c15-bff7-8b6637a8adb3")
+		)
+		(pin "4"
+			(uuid "f27bdb0d-9fa6-42bc-8035-29d427b4b107")
+		)
+		(pin "7"
+			(uuid "df7d9781-1b9a-4c86-acc4-72f35fad85a2")
+		)
+		(pin "21"
+			(uuid "ba15efb9-6436-421e-b022-7b0419513e55")
+		)
+		(pin "22"
+			(uuid "c5311c81-3b71-4ff8-a1fb-08bb9710f07f")
+		)
+		(pin "23"
+			(uuid "38fbcd1a-6f0c-4d9b-a5ae-13793a1fbe7c")
+		)
+		(pin "10"
+			(uuid "0b0fbc28-baac-4bfb-adee-3b2e34959eed")
+		)
+		(pin "1"
+			(uuid "bc6e8d45-15d3-48f1-8170-f4c1a44a4d32")
+		)
+		(pin "3"
+			(uuid "4ceccde1-4eac-49ac-a4fe-4d02a63d5a1b")
+		)
+		(pin "6"
+			(uuid "779c5cc3-0639-4eaf-aebd-8a272f2e1528")
+		)
+		(pin "16"
+			(uuid "9257a0f3-7ac5-4f25-8b01-27324743323e")
+		)
+		(pin "17"
+			(uuid "7fd49ae3-c467-4067-85bc-ec11fb14f9ff")
+		)
+		(pin "26"
+			(uuid "16c956c1-7a26-4674-b7ca-de53556522f4")
+		)
+		(pin "25"
+			(uuid "6f32b3b7-6740-43f6-8b7c-2460995150dc")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 128.27 204.47)
+		(size 91.44 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fdad31c2-c60d-4725-900e-268fe43bd8dc")
+		(property "Sheetname" "mux"
+			(at 128.27 203.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mux.kicad_sch"
+			(at 128.27 227.9146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

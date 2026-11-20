@@ -1,0 +1,59 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e28fb542-8a7d-4594-87ce-b49a8d5e0193")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 113.03 143.51)
+		(size 57.15 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a0ac34f5-ac56-422c-9b39-d505646240fc")
+		(property "Sheetname" "MCU Block"
+			(at 113.03 142.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_Block.kicad_sch"
+			(at 113.03 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project ""
+				(path "/fdad31c2-c60d-4725-900e-268fe43bd8dc"
+					(page "#")
+				)
+			)
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc"
+					(page "3")
+				)
+			)
+		)
+	)
+)
