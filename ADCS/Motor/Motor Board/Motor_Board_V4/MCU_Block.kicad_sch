@@ -32668,6 +32668,17 @@
 		)
 		(uuid "0f346cfe-6adf-4276-aab6-4eb7947da76a")
 	)
+	(hierarchical_label "MCU1_Fault_Detect_4"
+		(shape input)
+		(at 215.9 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1540ae45-04da-4267-96ec-230ef74a4133")
+	)
 	(hierarchical_label "MCU2_Motor_4_Current_C"
 		(shape input)
 		(at 209.55 161.29 90)
@@ -32712,6 +32723,17 @@
 		)
 		(uuid "33ca6f21-4715-4470-bbfe-fca840a2838a")
 	)
+	(hierarchical_label "MCU2_PWM_SYNC"
+		(shape input)
+		(at 281.94 160.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35ad2fd4-b7d8-488a-a04b-8dad0aa7d9be")
+	)
 	(hierarchical_label "Motor_3_VCC"
 		(shape input)
 		(at 25.4 132.08 270)
@@ -32744,6 +32766,17 @@
 			(justify left)
 		)
 		(uuid "3e312c71-91d3-4e49-b80c-87dae09a6eb0")
+	)
+	(hierarchical_label "MCU1_Fault_Detect_3"
+		(shape input)
+		(at 213.36 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ea6a3b5-a810-49d5-ae1f-309402f5b100")
 	)
 	(hierarchical_label "Motor_1_VCC"
 		(shape input)
@@ -32789,6 +32822,28 @@
 		)
 		(uuid "4d0b41e2-9576-4133-adae-21d6aab7bcc1")
 	)
+	(hierarchical_label "MCU1_Fault_Detect_1"
+		(shape input)
+		(at 208.28 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51357c7e-aa2b-400c-87a9-e5ca6a30d89d")
+	)
+	(hierarchical_label "MCU1_Fault_Detect_2"
+		(shape input)
+		(at 210.82 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52b58ba6-5e0e-4715-be21-98b8ea952e02")
+	)
 	(hierarchical_label "MCU1_SPI1_NSS"
 		(shape input)
 		(at 165.1 83.82 270)
@@ -32824,7 +32879,7 @@
 	)
 	(hierarchical_label "MCU2_Motor_1_Current_C"
 		(shape input)
-		(at 125.73 158.75 90)
+		(at 125.73 160.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32843,6 +32898,17 @@
 			(justify right)
 		)
 		(uuid "6cb38953-d19f-4172-b972-63f22c6f028e")
+	)
+	(hierarchical_label "MCU2_Fault_Detect_1"
+		(shape input)
+		(at 212.09 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6cdbbfb3-eaa7-4104-a267-01a360f2d553")
 	)
 	(hierarchical_label "MCU2_Motor_4_Current_B"
 		(shape input)
@@ -32865,6 +32931,17 @@
 			(justify left)
 		)
 		(uuid "7d5432ec-082c-48ea-b2d2-0c51402b7ca0")
+	)
+	(hierarchical_label "MCU2_PWM_SYNC"
+		(shape input)
+		(at 212.09 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8175bcb8-24cd-4ceb-a997-19c481276875")
 	)
 	(hierarchical_label "MUX_3V3"
 		(shape input)
@@ -32931,6 +33008,17 @@
 			(justify left)
 		)
 		(uuid "a9633542-6962-4277-ad08-4bb728f6b2bc")
+	)
+	(hierarchical_label "MCU2_Fault_Detect_4"
+		(shape input)
+		(at 219.71 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac1046d9-9a32-4987-9aaa-04a6a1b32bbf")
 	)
 	(hierarchical_label "MCU1_Motor_3_Current_B"
 		(shape input)
@@ -33009,6 +33097,28 @@
 		)
 		(uuid "df40fc89-ddd0-45c2-a93a-b10d6e28b380")
 	)
+	(hierarchical_label "MCU2_Fault_Detect_3"
+		(shape input)
+		(at 217.17 160.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e0049b1a-217a-4710-bed8-3be1b397b881")
+	)
+	(hierarchical_label "MCU2_Fault_Detect_2"
+		(shape input)
+		(at 214.63 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e682d68c-9337-4682-b2b2-d3419ad633bb")
+	)
 	(hierarchical_label "MCU1_Motor_3_Current_A"
 		(shape input)
 		(at 157.48 38.1 90)
@@ -33019,6 +33129,17 @@
 			(justify left)
 		)
 		(uuid "e7673d9d-04e8-4291-ab45-4c4ad623d290")
+	)
+	(hierarchical_label "MCU1_PWM_SYNC"
+		(shape input)
+		(at 208.28 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f646dfee-3016-484e-9d39-cbd52a0cddb4")
 	)
 	(hierarchical_label "MCU1_Motor_2_Current_A"
 		(shape input)
