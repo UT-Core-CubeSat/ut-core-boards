@@ -10730,534 +10730,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TPS2552DRVT-1_1"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IC"
-				(at 7.366 7.366 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "TPS2552DRVT-1"
-				(at 7.366 4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "SON65P200X200X80-7N"
-				(at 26.67 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-				(at 26.67 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "0.8"
-				(at 26.67 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "595-TPS2552DRVT-1"
-				(at 26.67 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-				(at 26.67 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Texas Instruments"
-				(at 26.67 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-				(at 26.67 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "TPS2552DRVT-1_1_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 25.4 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_out line
-					(at 0 0 0)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "ILIM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "~{FAULT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -5.08 180)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -2.54 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 0 180)
-					(length 5.08)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -17.78 90)
-					(length 5.08)
-					(name "EP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "TPS2552DRVT-1_2"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IC"
-				(at 7.366 7.366 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "TPS2552DRVT-1"
-				(at 7.366 4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "SON65P200X200X80-7N"
-				(at 26.67 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-				(at 26.67 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "0.8"
-				(at 26.67 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "595-TPS2552DRVT-1"
-				(at 26.67 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-				(at 26.67 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Texas Instruments"
-				(at 26.67 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-				(at 26.67 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "TPS2552DRVT-1_2_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 25.4 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_out line
-					(at 0 0 0)
-					(length 5.08)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "ILIM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "~{FAULT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -5.08 180)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 -2.54 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 30.48 0 180)
-					(length 5.08)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -17.78 90)
-					(length 5.08)
-					(name "EP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "TPS2553DRVT_1"
 			(pin_names
 				(offset 0.254)
@@ -16927,10 +16399,6 @@
 		(uuid "5ed0b646-5113-48b7-9003-1165ed0066a4")
 	)
 	(no_connect
-		(at 165.1 83.82)
-		(uuid "5ffed6f5-dd71-4a80-87e4-2103e675630c")
-	)
-	(no_connect
 		(at 224.79 -241.3)
 		(uuid "61ee56b6-2c04-4419-9884-46ada0b65888")
 	)
@@ -16957,10 +16425,6 @@
 	(no_connect
 		(at 266.7 67.31)
 		(uuid "6a59efe9-12f8-472d-8265-efd0aac43393")
-	)
-	(no_connect
-		(at 168.91 207.01)
-		(uuid "6e209528-dbea-4337-984d-fede2c82fd80")
 	)
 	(no_connect
 		(at 22.86 -180.34)
@@ -25182,7 +24646,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 91.44) (xy 173.99 91.44)
+			(xy 142.24 91.44) (xy 143.51 91.44)
 		)
 		(stroke
 			(width 0)
@@ -29001,12 +28465,12 @@
 		(uuid "097b05da-4865-421b-a279-eb44d1d9788e")
 	)
 	(label "MCU2_FRAM1_F"
-		(at 204.47 161.29 90)
+		(at 143.51 207.01 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "0995c5ac-f711-4e2e-8be8-1fa081662dfb")
 	)
@@ -30461,7 +29925,7 @@
 		(uuid "5bd9d8f0-dd6a-45af-8c26-21346a15f739")
 	)
 	(label "VREF1"
-		(at 173.99 91.44 270)
+		(at 143.51 91.44 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -31161,12 +30625,12 @@
 		(uuid "8595b4c7-e044-489c-8f67-f4568f4e109a")
 	)
 	(label "MCU2_FRAM3_F"
-		(at 199.39 161.29 90)
+		(at 138.43 207.01 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "862e7dc1-b994-4342-9f42-e83e6c2dae17")
 	)
@@ -31531,12 +30995,12 @@
 		(uuid "9ebbb78a-1451-42b0-9f8a-0ef51728dab1")
 	)
 	(label "MCU2_FRAM2_F"
-		(at 201.93 161.29 90)
+		(at 140.97 207.01 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9f551202-8c5c-42ee-a6bf-553c9ff1f421")
 	)
@@ -31671,12 +31135,12 @@
 		(uuid "a70b622f-f3a9-457b-a78f-9b997d00aafa")
 	)
 	(label "MCU1_FRAM2_F"
-		(at 198.12 38.1 90)
+		(at 137.16 83.82 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a86a8b92-1486-41ed-8c7f-f1aa86192264")
 	)
@@ -31781,12 +31245,12 @@
 		(uuid "b127d9ba-37cd-4750-8bc5-0fec52c17faf")
 	)
 	(label "MCU1_FRAM1_F"
-		(at 200.66 38.1 90)
+		(at 139.7 83.82 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b2331651-8675-401f-a963-457c564edcec")
 	)
@@ -32561,12 +32025,12 @@
 		(uuid "dabf2ef7-4905-4b4b-ace6-83ff661ae361")
 	)
 	(label "MCU1_FRAM3_F"
-		(at 195.58 38.1 90)
+		(at 134.62 83.82 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "dba96f96-6ab9-4404-a6a0-5eca17eec8c9")
 	)
@@ -33162,14 +32626,25 @@
 	)
 	(hierarchical_label "MCU2_SPI1_SCK"
 		(shape input)
-		(at 118.11 160.02 90)
+		(at 171.45 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "01f24062-5d7d-4785-a8a3-0b1061cf4601")
+	)
+	(hierarchical_label "MCU2_Motor_4_Current_A"
+		(shape input)
+		(at 204.47 161.29 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "01f24062-5d7d-4785-a8a3-0b1061cf4601")
+		(uuid "08470755-555c-4391-a457-99fb363c3ce5")
 	)
 	(hierarchical_label "MUX_SEL"
 		(shape input)
@@ -33184,14 +32659,58 @@
 	)
 	(hierarchical_label "MCU2_SPI1_MISO"
 		(shape input)
-		(at 130.81 161.29 90)
+		(at 173.99 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f346cfe-6adf-4276-aab6-4eb7947da76a")
+	)
+	(hierarchical_label "MCU2_Motor_4_Current_C"
+		(shape input)
+		(at 209.55 161.29 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "0f346cfe-6adf-4276-aab6-4eb7947da76a")
+		(uuid "17a60020-d74d-4e82-99d4-7aecde1899b5")
+	)
+	(hierarchical_label "MCU2_Motor_3_Current_B"
+		(shape input)
+		(at 199.39 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "233190ef-081c-44c8-a51c-6b1132842c66")
+	)
+	(hierarchical_label "MCU2_Motor_3_Current_C"
+		(shape input)
+		(at 201.93 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30ba8bdf-0140-451c-af9a-5f68126dd257")
+	)
+	(hierarchical_label "MCU1_Motor_1_Current_A"
+		(shape input)
+		(at 111.76 36.83 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33ca6f21-4715-4470-bbfe-fca840a2838a")
 	)
 	(hierarchical_label "Motor_3_VCC"
 		(shape input)
@@ -33206,14 +32725,25 @@
 	)
 	(hierarchical_label "MCU1_SPI1_SCK"
 		(shape input)
-		(at 114.3 36.83 90)
+		(at 167.64 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "39ea1084-c6d2-4aee-9b8b-8eca621136ad")
+	)
+	(hierarchical_label "MCU1_Motor_2_Current_B"
+		(shape input)
+		(at 129.54 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "39ea1084-c6d2-4aee-9b8b-8eca621136ad")
+		(uuid "3e312c71-91d3-4e49-b80c-87dae09a6eb0")
 	)
 	(hierarchical_label "Motor_1_VCC"
 		(shape input)
@@ -33226,49 +32756,115 @@
 		)
 		(uuid "4313ff7e-cf40-4467-96f5-77960426fa81")
 	)
-	(hierarchical_label "MCU2_SPI1_MOSI"
+	(hierarchical_label "MCU1_Motor_4_Current_A"
 		(shape input)
-		(at 133.35 161.29 90)
+		(at 200.66 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
+		)
+		(uuid "45834e52-7ec0-4dfc-8d0f-65682f8c7b8d")
+	)
+	(hierarchical_label "MCU2_SPI1_MOSI"
+		(shape input)
+		(at 176.53 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
 		(uuid "476fd14e-a7ca-4dc7-a094-13011c9453e7")
 	)
-	(hierarchical_label "MCU1_SPI1_NSS"
+	(hierarchical_label "MCU1_Motor_2_Current_C"
 		(shape input)
-		(at 121.92 36.83 90)
+		(at 154.94 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
+		)
+		(uuid "4d0b41e2-9576-4133-adae-21d6aab7bcc1")
+	)
+	(hierarchical_label "MCU1_SPI1_NSS"
+		(shape input)
+		(at 165.1 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
 		(uuid "573e6896-7e63-4f55-8994-18577ce10bd3")
 	)
-	(hierarchical_label "MCU2_SPI1_NSS"
+	(hierarchical_label "MCU2_Motor_1_Current_B"
 		(shape input)
-		(at 125.73 160.02 90)
+		(at 118.11 160.02 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
+		)
+		(uuid "582a55f8-6356-4553-830d-866d18b59a1b")
+	)
+	(hierarchical_label "MCU2_SPI1_NSS"
+		(shape input)
+		(at 168.91 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
 		(uuid "586f49dd-39b7-466d-9249-7c777efcf266")
 	)
-	(hierarchical_label "MCU1_SPI1_MISO"
+	(hierarchical_label "MCU2_Motor_1_Current_C"
 		(shape input)
-		(at 127 38.1 90)
+		(at 125.73 158.75 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
+		(uuid "668d4b69-5ad2-42be-910d-60641815ad6c")
+	)
+	(hierarchical_label "MCU1_SPI1_MISO"
+		(shape input)
+		(at 170.18 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
 		(uuid "6cb38953-d19f-4172-b972-63f22c6f028e")
+	)
+	(hierarchical_label "MCU2_Motor_4_Current_B"
+		(shape input)
+		(at 207.01 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "78428d27-3633-45e1-ac65-adf2eff13450")
+	)
+	(hierarchical_label "MCU2_Motor_3_Current_A"
+		(shape input)
+		(at 161.29 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7d5432ec-082c-48ea-b2d2-0c51402b7ca0")
 	)
 	(hierarchical_label "MUX_3V3"
 		(shape input)
@@ -33280,6 +32876,28 @@
 			(justify left)
 		)
 		(uuid "8417ff77-8d90-4848-8bdf-6db55609d249")
+	)
+	(hierarchical_label "MCU1_Motor_1_Current_C"
+		(shape input)
+		(at 121.92 36.83 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "88b9cd07-ea86-47ad-85b3-91d5a02e15b3")
+	)
+	(hierarchical_label "MCU1_Motor_1_Current_B"
+		(shape input)
+		(at 114.3 36.83 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d667c87-7105-452f-907f-4e13bbaa33ce")
 	)
 	(hierarchical_label "Motor_4_VCC"
 		(shape input)
@@ -33303,6 +32921,28 @@
 		)
 		(uuid "a076620a-7fc6-4a71-b3af-afee7b673e20")
 	)
+	(hierarchical_label "MCU2_Motor_2_Current_A"
+		(shape input)
+		(at 130.81 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a9633542-6962-4277-ad08-4bb728f6b2bc")
+	)
+	(hierarchical_label "MCU1_Motor_3_Current_B"
+		(shape input)
+		(at 195.58 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3f0742b-8ea5-46c3-9a30-acab6aca7808")
+	)
 	(hierarchical_label "Motor_2_VCC"
 		(shape input)
 		(at 30.48 132.08 270)
@@ -33325,16 +32965,104 @@
 		)
 		(uuid "c7d44077-b3df-49cc-869d-2eb0b141a5c1")
 	)
-	(hierarchical_label "MCU1_SPI1_MOSI"
+	(hierarchical_label "MCU2_Motor_2_Current_C"
 		(shape input)
-		(at 129.54 38.1 90)
+		(at 158.75 161.29 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
+		(uuid "c946cfb6-cbdd-4b3c-a39f-444f5b571c0c")
+	)
+	(hierarchical_label "MCU1_SPI1_MOSI"
+		(shape input)
+		(at 172.72 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
 		(uuid "cba10119-6f0e-42bf-952a-9c9b73338e68")
+	)
+	(hierarchical_label "MCU2_Motor_1_Current_A"
+		(shape input)
+		(at 115.57 160.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6a98369-fbbd-4164-b5ee-2ae214266384")
+	)
+	(hierarchical_label "MCU2_Motor_2_Current_B"
+		(shape input)
+		(at 133.35 161.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df40fc89-ddd0-45c2-a93a-b10d6e28b380")
+	)
+	(hierarchical_label "MCU1_Motor_3_Current_A"
+		(shape input)
+		(at 157.48 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7673d9d-04e8-4291-ab45-4c4ad623d290")
+	)
+	(hierarchical_label "MCU1_Motor_2_Current_A"
+		(shape input)
+		(at 127 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f78c3929-1df0-4f33-acf5-eb9911333c52")
+	)
+	(hierarchical_label "MCU1_Motor_3_Current_C"
+		(shape input)
+		(at 198.12 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb6c0cfd-d8c4-4baa-98e4-0eb78b103918")
+	)
+	(hierarchical_label "MCU1_Motor_4_Current_C"
+		(shape input)
+		(at 205.74 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fbbe1321-06ad-4aff-b307-ea3723525f92")
+	)
+	(hierarchical_label "MCU1_Motor_4_Current_B"
+		(shape input)
+		(at 203.2 38.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe6b6327-534e-4fe9-ab27-65a5619354f3")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -40754,163 +40482,6 @@
 			(project "Motor_Board_V4"
 				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc/a0ac34f5-ac56-422c-9b39-d505646240fc"
 					(reference "U40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "TPS2552DRVT-1_1")
-		(lib_id "TPS2552DRVT-1:TPS2552DRVT-1")
-		(at 416.56 166.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2fa29723-09a8-43ab-97bd-a4213d9c21bc")
-		(property "Reference" "IC18"
-			(at 439.674 177.292 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS2552DRVT-1"
-			(at 431.8 174.244 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TPS2552DRVT-1:TPS2552DRVT-1"
-			(at 443.23 261.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-			(at 443.23 361.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" ""
-			(at 416.56 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "0.8"
-			(at 443.23 561.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "595-TPS2552DRVT-1"
-			(at 443.23 661.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-			(at 443.23 761.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 443.23 861.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-			(at 443.23 961.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "28221489-ed38-4724-8a09-2677703dd0aa")
-		)
-		(pin "6"
-			(uuid "7c81ab85-70b8-43e2-b030-cfecca598461")
-		)
-		(pin "1"
-			(uuid "28b3c2c8-d919-4c6e-bb78-6b5f46260066")
-		)
-		(pin "7"
-			(uuid "ad9ac557-dfdd-44aa-a187-cbc8621b7257")
-		)
-		(pin "3"
-			(uuid "5ff6a4e9-1950-4db2-8dab-3d0acac40932")
-		)
-		(pin "4"
-			(uuid "dd383bdf-b5a7-4381-a25a-c5a527ec7c56")
-		)
-		(pin "5"
-			(uuid "afe4c70b-0d10-42f0-88cf-4f983dac1576")
-		)
-		(instances
-			(project "Motor_Board_V4"
-				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc/a0ac34f5-ac56-422c-9b39-d505646240fc"
-					(reference "IC18")
 					(unit 1)
 				)
 			)
@@ -51488,163 +51059,6 @@
 		)
 	)
 	(symbol
-		(lib_name "TPS2552DRVT-1_2")
-		(lib_id "TPS2552DRVT-1:TPS2552DRVT-1")
-		(at 415.29 205.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "67811ad8-d81d-48c5-a3cd-132e523db6ae")
-		(property "Reference" "IC19"
-			(at 438.404 216.662 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS2552DRVT-1"
-			(at 430.53 213.614 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TPS2552DRVT-1:TPS2552DRVT-1"
-			(at 441.96 300.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2552-1.pdf?ts=1619858607532&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DTPS2552DRVT-1"
-			(at 441.96 400.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" ""
-			(at 415.29 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "0.8"
-			(at 441.96 600.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "595-TPS2552DRVT-1"
-			(at 441.96 700.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS2552DRVT-1?qs=QZKT0uTfj2IZaa3yHJ3nJQ%3D%3D"
-			(at 441.96 800.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 441.96 900.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TPS2552DRVT-1"
-			(at 441.96 1000.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "5a014e83-550e-4b2b-ba64-e0748324985c")
-		)
-		(pin "6"
-			(uuid "6038bdb3-7bc6-476d-b014-a760e9e6d778")
-		)
-		(pin "1"
-			(uuid "c9b734f8-e69b-4931-a834-b619cd169e46")
-		)
-		(pin "7"
-			(uuid "11aad8b4-2627-4198-82e1-13daa582ea51")
-		)
-		(pin "3"
-			(uuid "f499e339-756b-4174-a651-492d17890c96")
-		)
-		(pin "4"
-			(uuid "04db6c87-3899-4582-835e-8ad7eb9b9da4")
-		)
-		(pin "5"
-			(uuid "e81e8ba9-3b0e-4e1a-8828-b54eaab63232")
-		)
-		(instances
-			(project "Motor_Board_V4"
-				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc/a0ac34f5-ac56-422c-9b39-d505646240fc"
-					(reference "IC19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Diode:SS14")
 		(at 281.94 -234.95 90)
 		(unit 1)
@@ -54399,7 +53813,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 176.53 214.63 0)
+		(at 146.05 214.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -54409,7 +53823,7 @@
 		(dnp no)
 		(uuid "78d9d763-2768-46f1-99aa-94e8c3bbbcf9")
 		(property "Reference" "#PWR0101"
-			(at 176.53 220.98 0)
+			(at 146.05 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54420,7 +53834,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 217.678 90)
+			(at 146.05 217.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -54431,7 +53845,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 214.63 0)
+			(at 146.05 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54442,7 +53856,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 214.63 0)
+			(at 146.05 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54453,7 +53867,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 176.53 214.63 0)
+			(at 146.05 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63568,7 +62982,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 176.53 210.82 0)
+		(at 146.05 210.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -63578,7 +62992,7 @@
 		(dnp no)
 		(uuid "b281c96e-0d68-4787-8c04-55c067a42faf")
 		(property "Reference" "R24"
-			(at 176.276 209.55 0)
+			(at 145.796 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -63589,7 +63003,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 176.276 212.09 0)
+			(at 145.796 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -63600,7 +63014,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 174.752 210.82 90)
+			(at 144.272 210.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63611,7 +63025,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 210.82 0)
+			(at 146.05 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63622,7 +63036,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 176.53 210.82 0)
+			(at 146.05 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67968,7 +67382,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 172.72 87.63 0)
+		(at 142.24 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -67978,7 +67392,7 @@
 		(dnp no)
 		(uuid "cf0f5c8a-4d94-475a-ad37-4f0f3e13eab9")
 		(property "Reference" "R23"
-			(at 172.212 86.614 0)
+			(at 141.732 86.614 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -67989,7 +67403,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 172.212 89.154 0)
+			(at 141.732 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -68000,7 +67414,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 170.942 87.63 90)
+			(at 140.462 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68011,7 +67425,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 87.63 0)
+			(at 142.24 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68022,7 +67436,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 172.72 87.63 0)
+			(at 142.24 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

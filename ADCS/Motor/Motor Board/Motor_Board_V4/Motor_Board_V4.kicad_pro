@@ -517,8 +517,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -650,7 +650,7 @@
         "uuid": "b71d0c86-7937-4d06-842a-38a28ba72954"
       }
     ],
-    "used_designators": "#FLG17,#PWR2,#PWR11,IC6-7,IC13,IC24",
+    "used_designators": "#PWR17,#PWR19,#PWR21-22,IC27-29,C60,C89",
     "variants": []
   },
   "sheets": [
