@@ -2537,6 +2537,16 @@
 		)
 		(uuid "02c04982-4c07-42a7-a301-78fef3ac7ee8")
 	)
+	(label "MCU2_PG1"
+		(at 46.99 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "05038d80-5969-4a7f-be59-8a3dca7a7efb")
+	)
 	(label "MCU_MR"
 		(at 77.47 161.29 90)
 		(effects
@@ -2546,6 +2556,26 @@
 			(justify left bottom)
 		)
 		(uuid "082e31e2-5cc0-45f2-8309-8c76468957a8")
+	)
+	(label "MCU1_PG2"
+		(at 196.85 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d9f7082-3d22-44fa-842b-d41b9eb9942f")
+	)
+	(label "MCU2_PG1"
+		(at 171.45 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "122672d0-4abe-477c-8421-cd0e2f6104d1")
 	)
 	(label "MUX_SEL"
 		(at 74.93 91.44 180)
@@ -2567,6 +2597,16 @@
 		)
 		(uuid "2ac3b37c-b84f-4926-a06f-919ab032a935")
 	)
+	(label "MCU2_PG3"
+		(at 196.85 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3316c38d-1a6a-4528-953c-eddd82cb6acd")
+	)
 	(label "MUX_SEL"
 		(at 57.15 121.92 180)
 		(effects
@@ -2576,6 +2616,26 @@
 			(justify right bottom)
 		)
 		(uuid "3480b0fc-ece8-430c-bd0e-b730fe92fa1c")
+	)
+	(label "MCU2_PG2"
+		(at 46.99 186.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "47044f9e-4ae5-4dc4-8471-deced54eaac4")
+	)
+	(label "MCU1_PG1"
+		(at 46.99 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4865d59e-e1db-4a22-8a35-45fdda38370b")
 	)
 	(label "MCU_MR"
 		(at 196.85 64.77 0)
@@ -2587,6 +2647,26 @@
 		)
 		(uuid "4d0e9d00-7a64-48d6-93d4-e4d02ca1b3da")
 	)
+	(label "MCU_MR"
+		(at 218.44 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6348234d-0a38-4b96-9b8b-eb2ef2b1c845")
+	)
+	(label "MCU1_PG2"
+		(at 46.99 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6448b524-fb06-4c38-8bde-1af594a6e1d2")
+	)
 	(label "VCC_MUX"
 		(at 173.99 93.98 0)
 		(effects
@@ -2596,6 +2676,16 @@
 			(justify left bottom)
 		)
 		(uuid "6ba7c5b7-6b86-43b2-a0b0-f9184fcb4830")
+	)
+	(label "MCU1_PG4"
+		(at 193.04 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "72f40ad1-1452-4766-85e4-ee52f192a1ca")
 	)
 	(label "MUX_SEL"
 		(at 148.59 93.98 180)
@@ -2608,6 +2698,26 @@
 		(uuid "754193d4-c5d6-46ac-9ae8-87f224549419")
 	)
 	(label "VCC_MUX"
+		(at 218.44 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7835e5a8-4eff-4739-9110-9bc37e690d83")
+	)
+	(label "MCU1_PG1"
+		(at 171.45 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7a17ab6d-4aba-4251-b095-15a3821a65f8")
+	)
+	(label "VCC_MUX"
 		(at 151.13 123.19 0)
 		(effects
 			(font
@@ -2616,6 +2726,26 @@
 			(justify left bottom)
 		)
 		(uuid "86b21fb1-ded9-404d-881b-3d0ae355b405")
+	)
+	(label "MCU2_PG4"
+		(at 193.04 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8eac832d-4c67-421d-900d-bd0998e4455a")
+	)
+	(label "MCU1_PG4"
+		(at 46.99 184.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8edfc5de-4198-4dae-89d1-88cc81166494")
 	)
 	(label "MUX_SEL"
 		(at 96.52 58.42 180)
@@ -2657,6 +2787,16 @@
 		)
 		(uuid "a998b794-6249-4061-8dbf-b011ab0fe7bb")
 	)
+	(label "MCU1_PG3"
+		(at 46.99 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a9abb939-c19e-4688-854e-13e5ab0674dd")
+	)
 	(label "MUX_SEL"
 		(at 171.45 62.23 180)
 		(effects
@@ -2697,6 +2837,26 @@
 		)
 		(uuid "b74bc9d8-3841-4aa0-9458-629cf63a27d9")
 	)
+	(label "MCU2_PG2"
+		(at 196.85 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0cc8222-0f55-479e-bcf0-a685a77b330b")
+	)
+	(label "MCU1_PG3"
+		(at 196.85 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c840dd6e-9413-4d29-a7ff-829c095964e1")
+	)
 	(label "MCU_MR"
 		(at 121.92 60.96 0)
 		(effects
@@ -2708,6 +2868,16 @@
 		(uuid "c93b390f-eb7b-4412-bc06-277eb0560715")
 	)
 	(label "MUX_SEL"
+		(at 193.04 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3ee8a96-a257-43ce-a325-b321cf821572")
+	)
+	(label "MUX_SEL"
 		(at 96.52 161.29 90)
 		(effects
 			(font
@@ -2716,6 +2886,26 @@
 			(justify left bottom)
 		)
 		(uuid "d821eb95-79a9-476c-acea-23298e79b172")
+	)
+	(label "MCU2_PG3"
+		(at 46.99 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "deb9b429-ad26-4b28-956f-357d418504b4")
+	)
+	(label "MCU2_PG4"
+		(at 46.99 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec04e78e-6248-436f-be18-22a9c59fdf44")
 	)
 	(label "MCU_MR"
 		(at 173.99 96.52 0)
@@ -2770,6 +2960,17 @@
 		)
 		(uuid "264532da-7d35-4b01-9b14-5eef3dbde5cd")
 	)
+	(hierarchical_label "PG1"
+		(shape input)
+		(at 171.45 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "27efcc79-5269-4dc0-ac37-0e44595e2e9c")
+	)
 	(hierarchical_label "Motor_4_VCC"
 		(shape input)
 		(at 90.17 161.29 90)
@@ -2791,6 +2992,17 @@
 			(justify right)
 		)
 		(uuid "37317ea8-c90e-4435-9a46-3f9b2e3386b6")
+	)
+	(hierarchical_label "PG4"
+		(shape input)
+		(at 193.04 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4cf25894-983f-4c15-9f43-5afbe5794e2d")
 	)
 	(hierarchical_label "Motor_2_Current_B"
 		(shape input)
@@ -2934,6 +3146,28 @@
 			(justify left)
 		)
 		(uuid "ae6782aa-2b14-4643-9011-a1c8fe8467f7")
+	)
+	(hierarchical_label "PG3"
+		(shape input)
+		(at 196.85 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aed53963-dad5-439b-bee4-be1facf8cdaa")
+	)
+	(hierarchical_label "PG2"
+		(shape input)
+		(at 196.85 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "be7b003b-02a7-4017-b8c4-3d24d91685bb")
 	)
 	(hierarchical_label "Motor_1_Current_B"
 		(shape input)
@@ -4584,6 +4818,190 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "CubeSat:TMUX1574PWR")
+		(at 193.04 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8c0ed1c-2523-4491-875a-f6534133f708")
+		(property "Reference" "IC32"
+			(at 205.74 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TMUX1574PWR"
+			(at 205.74 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TMUX1574PWR:TMUX1574PWR"
+			(at 214.63 218.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tmux1574.pdf"
+			(at 214.63 318.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.2"
+			(at 214.63 518.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "595-TMUX1574PWR"
+			(at 214.63 618.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TMUX1574PWR?qs=byeeYqUIh0MjLW36DajeuA%3D%3D"
+			(at 214.63 718.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 214.63 818.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TMUX1574PWR"
+			(at 214.63 918.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "2"
+			(uuid "42bed0d3-7b73-4de0-b0ba-26c95e302ecf")
+		)
+		(pin "1"
+			(uuid "0c12d083-1876-4a10-8d4f-dec812bcdd92")
+		)
+		(pin "14"
+			(uuid "10cf4115-3543-426b-a940-7a87cfe3f682")
+		)
+		(pin "15"
+			(uuid "8ef22cf8-cdd3-4cf0-a126-ac951ea205bd")
+		)
+		(pin "16"
+			(uuid "d7154f35-80b2-4a64-935b-82303916ec23")
+		)
+		(pin "10"
+			(uuid "2d55f409-9c60-4a72-bfdd-697748a8af31")
+		)
+		(pin "11"
+			(uuid "8db5e6fd-a776-460f-ad00-a07e39dc8f8c")
+		)
+		(pin "5"
+			(uuid "9a96819d-7d2d-4540-a2ed-ea02ac6573c3")
+		)
+		(pin "13"
+			(uuid "d2bc6320-f3c5-446b-b5d2-9331e74d4639")
+		)
+		(pin "4"
+			(uuid "4c742909-1a63-40dc-b228-f6bd01653960")
+		)
+		(pin "3"
+			(uuid "098cf05b-25e8-4f3b-bee9-5460a2cd6390")
+		)
+		(pin "8"
+			(uuid "ecf114fe-420a-4f85-8929-5c6bb397a8ef")
+		)
+		(pin "9"
+			(uuid "d6473545-2ef3-4337-ac2f-1e1c7b3ea879")
+		)
+		(pin "12"
+			(uuid "b9acf8d9-142b-45fb-b8ff-6fc8d914fc19")
+		)
+		(pin "6"
+			(uuid "057c9554-97a8-4928-94bb-ad8273c497ba")
+		)
+		(pin "7"
+			(uuid "3e805544-2ffb-475f-9d34-a8e58d8780f8")
+		)
+		(instances
+			(project "Motor_Board_V4"
+				(path "/b71d0c86-7937-4d06-842a-38a28ba72954/fdad31c2-c60d-4725-900e-268fe43bd8dc"
+					(reference "IC32")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
 		(at 46.99 161.29)
 		(size 127 36.83)
@@ -5115,6 +5533,86 @@
 		(pin "MCU2_Fault_Detect_4" input
 			(at 92.71 198.12 270)
 			(uuid "4468935a-27c9-41fd-81be-db6426966715")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU1_PG_1" input
+			(at 46.99 180.34 180)
+			(uuid "369a3758-8657-4a98-8381-d14f2c2bc26f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU1_PG_2" input
+			(at 46.99 181.61 180)
+			(uuid "ee0d3016-6abc-4252-aff3-ae448973b160")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU1_PG_3" input
+			(at 46.99 182.88 180)
+			(uuid "56ccb3e6-c4c9-491f-a560-64a43600a0c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU1_PG_4" input
+			(at 46.99 184.15 180)
+			(uuid "06e2e26d-764d-4116-b86c-8ab2a21e536e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU2_PG_1" input
+			(at 46.99 185.42 180)
+			(uuid "ad49f366-3aef-4003-9ee8-6609cdb02c07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU2_PG_2" input
+			(at 46.99 186.69 180)
+			(uuid "679f013a-8c5b-49c7-8436-09b664ca9b2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU2_PG_3" input
+			(at 46.99 187.96 180)
+			(uuid "a91f996f-83ee-47d4-add5-1d64da4c9419")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU2_PG_4" input
+			(at 46.99 189.23 180)
+			(uuid "085df7d0-cf0a-445c-a08d-d4c5f9438d48")
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -32635,6 +32635,17 @@
 		)
 		(uuid "01f24062-5d7d-4785-a8a3-0b1061cf4601")
 	)
+	(hierarchical_label "MCU1_PG_2"
+		(shape input)
+		(at 200.66 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "071d0c08-f28c-4823-9001-e7c3c2a879da")
+	)
 	(hierarchical_label "MCU2_Motor_4_Current_A"
 		(shape input)
 		(at 204.47 161.29 90)
@@ -32690,6 +32701,17 @@
 		)
 		(uuid "17a60020-d74d-4e82-99d4-7aecde1899b5")
 	)
+	(hierarchical_label "MCU2_PG_4"
+		(shape input)
+		(at 209.55 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1b9cc7af-22de-493f-97ac-08627c5f94af")
+	)
 	(hierarchical_label "MCU2_Motor_3_Current_B"
 		(shape input)
 		(at 199.39 161.29 90)
@@ -32700,6 +32722,17 @@
 			(justify left)
 		)
 		(uuid "233190ef-081c-44c8-a51c-6b1132842c66")
+	)
+	(hierarchical_label "MCU1_PG_3"
+		(shape input)
+		(at 203.2 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "23c26601-7992-448b-8583-53dd783b00f6")
 	)
 	(hierarchical_label "MCU2_Motor_3_Current_C"
 		(shape input)
@@ -32844,6 +32877,17 @@
 		)
 		(uuid "52b58ba6-5e0e-4715-be21-98b8ea952e02")
 	)
+	(hierarchical_label "MCU1_PG_4"
+		(shape input)
+		(at 205.74 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "54b9280b-0833-4977-85d8-6d555eca8f21")
+	)
 	(hierarchical_label "MCU1_SPI1_NSS"
 		(shape input)
 		(at 165.1 83.82 270)
@@ -32909,6 +32953,17 @@
 			(justify left)
 		)
 		(uuid "6cdbbfb3-eaa7-4104-a267-01a360f2d553")
+	)
+	(hierarchical_label "MCU2_PG_2"
+		(shape input)
+		(at 204.47 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "73d6aa1e-e551-4114-ac34-72ed029f50d5")
 	)
 	(hierarchical_label "MCU2_Motor_4_Current_B"
 		(shape input)
@@ -32998,6 +33053,17 @@
 		)
 		(uuid "a076620a-7fc6-4a71-b3af-afee7b673e20")
 	)
+	(hierarchical_label "MCU1_PG_1"
+		(shape input)
+		(at 198.12 83.82 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a931c344-0371-4336-bd11-0eb60e5912ed")
+	)
 	(hierarchical_label "MCU2_Motor_2_Current_A"
 		(shape input)
 		(at 130.81 161.29 90)
@@ -33030,6 +33096,17 @@
 			(justify left)
 		)
 		(uuid "b3f0742b-8ea5-46c3-9a30-acab6aca7808")
+	)
+	(hierarchical_label "MCU2_PG_3"
+		(shape input)
+		(at 207.01 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c5cd8cfc-64ae-45ab-800b-9dbac7898a60")
 	)
 	(hierarchical_label "Motor_2_VCC"
 		(shape input)
@@ -33074,6 +33151,17 @@
 			(justify right)
 		)
 		(uuid "cba10119-6f0e-42bf-952a-9c9b73338e68")
+	)
+	(hierarchical_label "MCU2_PG_1"
+		(shape input)
+		(at 201.93 207.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d5aeae1d-edc5-4081-9368-c9f503745484")
 	)
 	(hierarchical_label "MCU2_Motor_1_Current_A"
 		(shape input)
